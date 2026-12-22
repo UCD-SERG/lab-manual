@@ -1,0 +1,19 @@
+We expect all lab members to mentor more junior lab members:
+
+- Postdocs mentor PhD students.
+- PhD students mentor MS students.
+- MS students mentor undergraduates.
+- Undergraduates mentor high school students, when we have them.
+
+You can also mentor someone more junior at your own career stage.
+For example, a third-year PhD student can mentor a first-year PhD student.
+
+Mentoring helps the mentor too:
+
+- It shows you what mentors need from their mentees,
+  which can help you become a better mentee.
+- It makes you explain your own methods and decisions,
+  which can clarify your understanding of them.
+
+[Our mentoring philosophy](#sec-mentoring-philosophy) lists what effective mentoring requires.
+Those points apply to every mentor in the lab, not only to PIs.

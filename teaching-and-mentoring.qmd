@@ -1,0 +1,22 @@
+# Teaching and Mentoring {#sec-teaching-and-mentoring}
+
+Every lab member teaches and mentors, whatever their career stage.
+This chapter describes what we expect,
+and how to teach, mentor, and give instructions well.
+For advice on being mentored, see @sec-managing-up.
+
+## See One, Do One, Teach One {#sec-see-do-teach}
+
+{{< include teaching-and-mentoring/see-one-do-one-teach-one.qmd >}}
+
+## Who Mentors Whom {#sec-who-mentors-whom}
+
+{{< include teaching-and-mentoring/who-mentors-whom.qmd >}}
+
+## Practicing Teaching {#sec-practicing-teaching}
+
+{{< include teaching-and-mentoring/practicing-teaching.qmd >}}
+
+## Principles for Teaching and Giving Instructions {#sec-giving-instructions}
+
+{{< include teaching-and-mentoring/giving-instructions.qmd >}}

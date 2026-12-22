@@ -546,6 +546,10 @@ This workflow enables a hybrid editing process where collaborators can make edit
 
 ## Additional Guidelines
 
+- **Put positive instructions before negative ones**:
+  say "do this" first and "don't do this" second,
+  in both manual content and agent instructions
+  (see the "Principles for Teaching and Giving Instructions" section of `teaching-and-mentoring.qmd`)
 - Maintain consistency with existing code style
 - Preserve all existing content when refactoring
 - Add blank lines before all lists
