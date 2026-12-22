@@ -1,0 +1,30 @@
+These principles apply when you teach a skill,
+mentor someone,
+assign a task,
+review someone's work,
+or write documentation:
+
+- **Say what to do before what not to do.**
+  Put the positive instruction first and the warning second,
+  so that the reader learns the right action before the mistake to avoid.
+- **Give the purpose.**
+  Explain why the task matters,
+  so that the person can make sensible choices when something unexpected happens.
+- **Show an example.**
+  Point to a finished version of the same kind of work.
+- **Describe the finished result.**
+  State what you need, in what form, and by when.
+- **Check understanding.**
+  Ask the person to describe their first step,
+  because "Do you have any questions?" is easy to answer with "no".
+- **Agree on when to ask for help.**
+  For example, "If you are still stuck after 30 minutes, message me."
+
+Here is the first principle applied to an instruction about data files:
+
+- **Do this**: "Read the raw data from the shared folder,
+  and save your cleaned copy under a new name.
+  Don't edit the raw file."
+- **Not this**: "Don't edit the raw file."
+
+The second version warns about a mistake but never says how to do the task.

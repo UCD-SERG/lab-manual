@@ -1,0 +1,21 @@
+"See one, do one, teach one" is a training model from surgery,
+usually credited to William Halsted's residency program at Johns Hopkins [@kotsis2013].
+We use it for lab skills,
+such as submitting a Slurm job or reviewing a pull request:
+
+1. **See one**: Watch someone do the task, and ask questions as they work.
+2. **Do one**: Do the task yourself, with someone available to help and to check the result.
+3. **Teach one**: Show the next person how to do it.
+
+The word "one" is not a limit.
+Watch or practice as many times as you need before you move to the next step.
+Critics of the model in surgery argue that it puts patients at risk.
+A review of the model concludes that it still works
+when it is combined with deliberate practice, adult learning principles, and simulation [@kotsis2013].
+
+Teaching is part of learning a skill, not only a service to others.
+A review of experiments compared teaching someone face-to-face, after preparing to do so,
+with explaining the material to oneself.
+Teaching tended to produce more learning,
+but the author describes the evidence as limited [@kobayashi2019].
+Explaining a method can also show you which parts you do not yet understand.

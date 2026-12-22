@@ -1,0 +1,15 @@
+We expect everyone to practice teaching regularly.
+Places to practice include:
+
+- lab meetings
+- Graduate Group in Epidemiology (GGE) seminars
+- conference presentations
+- one-on-one sessions with a newer lab member
+
+Start with a small topic and a familiar audience.
+For example, show one R function that you found useful at a lab meeting.
+Afterward, ask a listener which part was hardest to follow,
+and revise that part before you teach the topic again.
+
+If you write notes for a teaching session,
+consider adding them to this manual so that the next person can use them.

@@ -1,6 +1,6 @@
 # Professional Development
 
-## Mentoring Philosophy
+## Mentoring Philosophy {#sec-mentoring-philosophy}
 
 We believe in individualized mentoring that supports each person's unique career goals. Effective mentoring requires:
 
@@ -9,6 +9,8 @@ We believe in individualized mentoring that supports each person's unique career
 - Clear expectations and goals
 - Constructive feedback
 - Support for both research and career development
+
+See @sec-teaching-and-mentoring for how lab members teach and mentor each other.
 
 ## Individual Development Plans
 
@@ -78,6 +80,8 @@ Teaching and outreach are valuable professional development opportunities:
 - Graduate students are encouraged to gain teaching experience
 - We support science communication and outreach activities
 - Discuss opportunities with PIs
+
+See @sec-practicing-teaching for the teaching practice that we expect of everyone.
 
 The [UC Davis DataLab](https://github.com/ucdavisdatalab) offers various workshops and learning materials that can support your teaching and professional development. Their [workshop index](https://ucdavisdatalab.github.io/workshop_index/) provides a comprehensive catalog of available resources.
 
