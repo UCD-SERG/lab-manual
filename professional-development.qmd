@@ -65,7 +65,7 @@ in [*Principles of Scientific Writing*](https://morrison-lab.github.io/psw/).
 
 - [Building Your Funding Train](https://grantwriting.stanford.edu/resources/funding-train/)
 - [NIH Funding Opportunities](https://grants.nih.gov)
-- [NIAID: Prepare Your Application](https://www.niaid.nih.gov/grants-contracts/prepare-your-application)
+- [NIH Grant Writing Resources](https://grants.nih.gov/grants-process/write-application)
 
 ## PhD Dissertation Requirements {#sec-dissertation-requirements}
 
