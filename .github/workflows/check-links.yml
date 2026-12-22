@@ -49,7 +49,7 @@ jobs:
           # This check runs weekly, so add to the open issue if there is one.
           # Use only labels that exist in this repository:
           # `gh issue create` fails, and files nothing, if any label is missing.
-          EXISTING=$(gh issue list --state open --label bug --limit 200 \
+          EXISTING=$(gh issue list --state open --limit 200 \
             --json number,title \
             --jq "map(select(.title == \"$TITLE\"))[0].number // empty")
           if [ -n "$EXISTING" ]; then
