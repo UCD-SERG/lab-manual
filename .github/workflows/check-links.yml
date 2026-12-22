@@ -43,13 +43,19 @@ jobs:
           Please review the workflow logs above for details on which links are broken.
 
           This issue was automatically created by the link checker workflow.
-
-          @copilot please fix the broken links found in the main branch.
           EOF
           )
-          gh issue create \
-            --title "Broken links detected in main branch" \
-            --body "$BODY" \
-            --label "bug,automated,copilot"
+          TITLE="Broken links detected in main branch"
+          # This check runs weekly, so add to the open issue if there is one.
+          # Use only labels that exist in this repository:
+          # `gh issue create` fails, and files nothing, if any label is missing.
+          EXISTING=$(gh issue list --state open --label bug --limit 200 \
+            --json number,title \
+            --jq "map(select(.title == \"$TITLE\"))[0].number // empty")
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "$BODY"
+          else
+            gh issue create --title "$TITLE" --body "$BODY" --label bug
+          fi
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
