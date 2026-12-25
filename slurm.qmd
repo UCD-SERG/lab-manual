@@ -149,7 +149,7 @@ Rscript install-packages.R # Alternatively, run a package installation script in
 Figuring out the issues with some packages will require some trial and error. If you are still encountering problems installing a package, you may have to install other dependencies manually by reading through the error messages. If you try to install a dependency from CRAN and it isn't working, it may be a module. You can search for it using the `module spider` command: 
 
 ```bash
-module spider DEPENDENCY NAME
+module spider DEPENDENCY_NAME
 ```
 
 You can also reach out to UC Davis HPC support for help. Visit [hpc.ucdavis.edu](https://hpc.ucdavis.edu/) for support information.
@@ -167,7 +167,7 @@ Typically, you will want to initially test your scripts by initiating a developm
 sdev
 
 # Load all the modules required by the packages you are using
-module load MODULE NAME  
+module load MODULE_NAME
 
 # Load R (default version)*
 module load R 
