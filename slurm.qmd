@@ -33,11 +33,12 @@ ssh USERNAME@shiva.ucdavis.edu
 
 You will be prompted to enter your UC Davis credentials and may need to complete two-factor authentication. 
 
-Once you log in, you can view the contents of your home directory in command line by entering `cd $HOME`. You can create subfolders within this directory using the `mkdir` command. For example, you could make a "code" subdirectory and clone a Github repository there using the following code: 
+Once you log in, you can view the contents of your home directory in command line by entering `ls $HOME`. You can create subfolders within this directory using the `mkdir` command. For example, you could make a "code" subdirectory and clone a Github repository there using the following code: 
 
 ```bash
 cd $HOME
 mkdir code
+cd code
 git clone https://github.com/jadebc/covid19-infections.git
 ```
 
@@ -351,7 +352,6 @@ The file `analysis.out` will contain the log file for the R script `analysis.R`.
 #SBATCH --mail-type=ALL
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=64G
-#SBATCH --mem=64G
 #SBATCH --output=00-run_inc_log.out
 #SBATCH --time=47:59:00
 
@@ -381,5 +381,5 @@ sbatch myjob.sh
 To check on the status of your job, enter the following code into terminal: 
 
 ```bash
-squeue -u $USERNAME
+squeue -u $USER
 ```
