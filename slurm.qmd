@@ -56,7 +56,7 @@ R_LIBS=~/R/x86_64-pc-linux-gnu-library/4.0.2
 
 Alternatively, run an R script with the following code on the cluster:
 
-```bash
+```r
 r_environ_file_path = file.path(Sys.getenv("HOME"), ".Renviron")
 if (!file.exists(r_environ_file_path)) file.create(r_environ_file_path)
 
@@ -66,7 +66,8 @@ cat("\nR_LIBS=~/R/x86_64-pc-linux-gnu-library/4.0.2",
 
 To load packages that run off of C++, you'll need to set the correct compiler options in your R environment. 
 
-Open the Makevars file (`vi ~/.R/Makevars`) and append the following lines
+Create the `~/.R` directory if you do not have one (`mkdir -p ~/.R`),
+then open the Makevars file (`vi ~/.R/Makevars`) and append the following lines:
 
 ```bash
 CXX14FLAGS=-O3 -march=native -mtune=native -fPIC
@@ -75,7 +76,7 @@ CXX14=g++
 
 Alternatively, create an R script with the following code, and run it on the cluster: 
 
-```bash
+```r
 dotR = file.path(Sys.getenv("HOME"), ".R")
 if (!file.exists(dotR)) dir.create(dotR)
 
@@ -118,7 +119,7 @@ sdev
 You should only have to install packages once. The cluster may require that you specify the repository where the package is downloaded from. You may also need to add an additional argument to install.packages to prevent the packages from locking after installation:
 
 ```r
-install.packages(<PACKAGE NAME>, repos="https://cran.r-project.org", 
+install.packages("PACKAGE_NAME", repos="https://cran.r-project.org", 
                   INSTALL_opts = "--no-lock")
 ```
 
@@ -186,7 +187,7 @@ When using RStudio Server, you can test your code interactively. However, do NOT
 ### Filepaths & configuration on the cluster
 In most cases, you will want to test that the file paths work correctly on the cluster. You will likely need to add code to the configuration file in the project repository that specifies cluster-specific file paths. Here is an example: 
 
-```bash
+```r
 # set cluster-specific file paths
 if(Sys.getenv("LMOD_SYSHOST")!=""){
   
