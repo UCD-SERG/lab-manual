@@ -29,7 +29,7 @@ Appropriate study design is beyond the scope of this lab manual and is something
 
 ## 4.3 Register study protocols
 
-We register all randomized trials on [clinicaltrials.gov](clinicaltrials.gov), and in some cases register observational studies as well.
+We register all randomized trials on [clinicaltrials.gov](https://clinicaltrials.gov), and in some cases register observational studies as well.
 
 ## 4.4 Write and register pre-analysis plans
 
@@ -44,26 +44,25 @@ We write pre-analysis plans for most original research projects that are not exp
 7.  Definition of covariates
 8.  Statistical power calculation
 9.  Statistical analysis:
-
-- Type of model
-- Covariate selection / screening
-- Standard error estimation method
-- Missing data analysis
-- Assessment of effect modification / subgroup analyses
-- Sensitivity analyses
-- Negative control analyses
+    - Type of model
+    - Covariate selection / screening
+    - Standard error estimation method
+    - Missing data analysis
+    - Assessment of effect modification / subgroup analyses
+    - Sensitivity analyses
+    - Negative control analyses
 
 ## 4.5 Create reproducible workflows
 
 Reproducible workflows allow a user to reproduce study estimates and ideally figures and tables with a “single click”. In practice, this typically means running a single bash script that sources all replication scripts in a repository. These replication scripts complete data processing, data analysis, and figure/table generation. The following chapters provide detailed guidance on this topic:
 
-- Chapter 5: Code repositories
-- Chapter 6: Coding practices
-- Chapter 7: Coding style
-- Chapter 8: Code publication
-- Chapter 9: Working with big data
-- Chapter 10: Github
-- Chapter 11: Unix
+- [Code repositories](code-repositories.llms.md)
+- [Coding practices](coding-practices.llms.md)
+- [Coding style](coding-style.llms.md)
+- [Code publication](code-publication.llms.md)
+- [Working with big data](big-data.llms.md)
+- [GitHub](github.llms.md)
+- [Unix](unix.llms.md)
 
 For additional learning resources on reproducible research practices, see the [UC Davis DataLab Research Computing Starter Pack](https://github.com/ucdavisdatalab/workshop_research_computing).
 
@@ -87,7 +86,7 @@ A preprint is a scientific manuscript that has not been peer reviewed. Preprint 
 
 ## 4.9 Publish data (when possible) and replication scripts
 
-Publishing data and replication scripts allows other scientists to reproduce your work and to build upon it. We typically publish data on the Open Science Framework ([“Open Science Framework,” n.d.](#ref-osf)), share links to [Github](github.com) repositories, and archive code on [Zenodo](zenodo.org).
+Publishing data and replication scripts allows other scientists to reproduce your work and to build upon it. We typically publish data on the Open Science Framework ([“Open Science Framework,” n.d.](#ref-osf)), share links to [GitHub](https://github.com) repositories, and archive code on [Zenodo](https://zenodo.org).
 
 “EQUATOR Network: Enhancing the QUAlity and Transparency of Health Research.” n.d. EQUATOR Network. <https://equator-network.org/>.
 

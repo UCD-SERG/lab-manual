@@ -56,7 +56,7 @@ Sometimes, a reviewer asks for content that was already in the manuscript. In th
 >
 > \[quote the content that was already there before\]”
 
-The reviewer doesn’t need to know that they missed it the last time (see also: [implicature](https://en.wikipedia.org/wiki/Implicature).
+The reviewer doesn’t need to know that they missed it the last time (see also: [implicature](https://en.wikipedia.org/wiki/Implicature)).
 
 **Additional tips:**
 

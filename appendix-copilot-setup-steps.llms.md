@@ -47,7 +47,7 @@ This appendix contains the complete `.github/workflows/copilot-setup-steps.yml` 
 >       # Checkout code - Copilot will do this automatically if we don't,
 >       # but we need it to install dependencies from renv.lock
 >       - name: Checkout code
->         uses: actions/checkout@v4
+>         uses: actions/checkout@v7
 >
 >       # R and renv setup steps disabled for now - we don't have any R code to run yet
 >       # When R code is needed, uncomment the following steps:

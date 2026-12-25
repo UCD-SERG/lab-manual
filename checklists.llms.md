@@ -100,7 +100,7 @@ Does the text avoid directionless words? (e.g., instead of writing, ‘Precipita
 
 Does the text avoid making causal claims that are not supported by the study design? Be careful about the words “effect”, “increase”, and “decrease”, which are often interpreted as causal.
 
-Does the text avoid describing results with the word “significant”, which can easily be confused with statistical significance? (see references on this topic [here](https://journals.lww.com/epidem/Fulltext/2001/05000/The_Value_of_P.2.aspx))
+Does the text avoid describing results with the word “significant”, which can easily be confused with statistical significance? (see [The Value of P](https://journals.lww.com/epidem/Fulltext/2001/05000/The_Value_of_P.2.aspx))
 
 Have you drafted author contributions? Do they follow the CRediT: Contributor Roles Taxonomy ([“CRediT,” n.d.](#ref-credit)) for author contributions?
 
@@ -114,7 +114,7 @@ Are there sufficient numerical / text labels and breaks on the x-axis and y-axis
 
 Is the font size appropriate (i.e., large enough to read, not so large that it distracts from the data presented in the figure?)
 
-Are the colors used colorblind friendly? See a colorblind-friendly palette [here](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/#a-colorblind-friendly-palette), a neat palette generator with colorblind options [here](https://medialab.github.io/iwanthue/?utm_source=Nature+Briefing&utm_campaign=2c68711076-briefing-dy-20211006&utm_medium=email&utm_term=0_c9dfd39373-2c68711076-44335685), and an article on why this matters: The misuse of colour in science communication ([Crameri et al. 2020](#ref-crameri2020))
+Are the colors used colorblind friendly? See a [colorblind-friendly palette](http://www.cookbook-r.com/Graphs/Colors_(ggplot2)/#a-colorblind-friendly-palette), a [palette generator with colorblind options](https://medialab.github.io/iwanthue/), and an article on why this matters: The misuse of colour in science communication ([Crameri et al. 2020](#ref-crameri2020))
 
 Are colors/shapes/line types defined in a legend?
 

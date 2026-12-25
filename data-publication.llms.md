@@ -20,13 +20,14 @@ If the data are bigger, then maintaining them under version control in your git 
 
 We recommend cross-linking public files in GitHub (scripts/notebooks only) and OSF/Dryad/institutional digital repositories.
 
-Below are the main steps to making data public, after finalizing the analysis datasets and scripts:\
-1. Remove Protected Health Information (PHI)\
-2. Create public IDs or join already created public IDs to the data\
-3. Create an OSF repository and/or Dryad/institutional digital repository\
-4. Edit analysis scripts to run using the public datasets and test (optional)\
-5. Create a public github page for analysis scripts and link to OSF and/or Dryad/Zenodo\
-6. Go live
+Below are the main steps to making data public, after finalizing the analysis datasets and scripts:
+
+1.  Remove Protected Health Information (PHI)\
+2.  Create public IDs or join already created public IDs to the data\
+3.  Create an OSF repository and/or Dryad/institutional digital repository\
+4.  Edit analysis scripts to run using the public datasets and test (optional)\
+5.  Create a public github page for analysis scripts and link to OSF and/or Dryad/Zenodo\
+6.  Go live
 
 ## 17.2 Removing PHI
 
@@ -34,13 +35,15 @@ Once the data is finalized for analysis, the first step is to strip it of Protec
 
 ### 17.2.1 Personal information
 
-These are identifiers that directly point to specific individuals, such as:\
+These are identifiers that directly point to specific individuals, such as:
+
 - Names, addresses, photographs, date of birth\
 - A combination of age, sex, and geographic location (below population 20,000) is considered identifiable
 
 ### 17.2.2 Dates
 
-Any specific dates (e.g., study visit dates, birth dates, treatment dates) are usually problematic.\
+Any specific dates (e.g., study visit dates, birth dates, treatment dates) are usually problematic.
+
 - If a dataset requires high resolution temporal information, coarsen visit or measurement dates to be two variables: year and week of the year (1-52).\
 - If a dataset requires age, provide that information without a birth date (typically month resolution is sufficient)
 
@@ -119,7 +122,8 @@ Make minor changes to the analysis scripts so that they run on public data. If u
 
 At minimum, we should include all of the scripts required to run the analyses. **IMPORTANT**: ensure you have taken a snapshot and saved your computing environment using the `renv` package (see [Reproducible Environments](https://morrison-lab.github.io/psc/chapters/reproducible-environments.html)).
 
-See examples:\
+See examples:
+
 - ACTION - https://github.com/proctor-ucsf/ACTION-public\
 - NAITRE - https://github.com/proctor-ucsf/NAITRE-primary
 

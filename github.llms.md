@@ -54,7 +54,7 @@ GitHub Copilot is an AI-powered coding assistant that can significantly accelera
 3.  Click the blue “Get GitHub!” button near the top right
 4.  When you receive the invitation email, make sure to check the “Ask for a GitHub Copilot seat (optional)” checkbox before joining ([Figure 11.1](#fig-request-copilot-seat))
 
-[![](assets/images/github-copilot-invitation-email.png)](assets/images/github-copilot-invitation-email.png "Figure 11.1: UC Davis GitHub invitation with Copilot seat option")
+[![Invitation to join the UC Davis organization on GitHub. The box labeled 'Ask for a GitHub Copilot seat (optional)' is checked, above the 'Join UC Davis' and 'Decline' buttons.](assets/images/github-copilot-invitation-email.png)](assets/images/github-copilot-invitation-email.png "Figure 11.1: UC Davis GitHub invitation with Copilot seat option")
 
 Figure 11.1: UC Davis GitHub invitation with Copilot seat option
 
@@ -67,7 +67,7 @@ Figure 11.1: UC Davis GitHub invitation with Copilot seat option
 2.  Scroll to the “Get Copilot from an organization” section at the bottom
 3.  Find the “ucdavis” entry and click the request button
 
-[![](assets/images/github-copilot-settings-page.png)](assets/images/github-copilot-settings-page.png "Figure 11.2: GitHub Copilot settings page showing organization options")
+[![The ucdavis entry in the GitHub Copilot settings, with the note 'Admins have enabled Copilot for this organization, but you don't have access' and a 'Remove request' button, which appears after you request a seat.](assets/images/github-copilot-settings-page.png)](assets/images/github-copilot-settings-page.png "Figure 11.2: GitHub Copilot settings page showing organization options")
 
 Figure 11.2: GitHub Copilot settings page showing organization options
 

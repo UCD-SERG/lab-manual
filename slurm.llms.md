@@ -6,7 +6,9 @@ When you need to run a script that requires a large amount of RAM, large files, 
 
 ### 18.1.1 Available Resources
 
-**UC Davis HPC Clusters:** - **Farm Cluster** ([hpc.ucdavis.edu](https://hpc.ucdavis.edu/)): UC Davis’s primary HPC cluster providing shared computing resources for research
+**UC Davis HPC Clusters:**
+
+- **Farm Cluster** ([hpc.ucdavis.edu](https://hpc.ucdavis.edu/)): UC Davis’s primary HPC cluster providing shared computing resources for research
 
 **PHS Shared Compute Environments:** For lab members affiliated with the School of Public Health Sciences (PHS), additional shared computing environments are available. These environments provide secure, HIPAA-compliant computing resources suitable for working with sensitive health data.
 
@@ -15,7 +17,11 @@ When you need to run a script that requires a large amount of RAM, large files, 
 
 For detailed information about PHS shared compute environments, including access procedures, security guidelines, and usage policies, please refer to the [PHS Shared Compute Environments Guide](assets/files/PHS_Shared_Compute_Environments.pdf).
 
-Contact lab leadership for assistance with: - Requesting access to computing resources - Choosing the appropriate computing environment for your project - Setting up your computing environment
+Contact lab leadership for assistance with:
+
+- Requesting access to computing resources
+- Choosing the appropriate computing environment for your project
+- Setting up your computing environment
 
 ## 18.2 Getting started with SLURM clusters
 
@@ -388,7 +394,7 @@ However, saving files to group storage can be tricky. You can try using the scp 
 
 ### 18.8.3 Folder permissions
 
-Generally, when we put folders in `$GROUP_HOME` or `$GROUP_SCRATCH`, it is so that we can collaborate on an analysis within the research group, so multiple people need to be able to access the folders. If you create a new folder in `$GROUP_HOME` or `$GROUP_SCRATCH`, please check the folder’s permissions to ensure that other group members are able to access its contents. For example, you can inspect a folder’s permissions by running `ls -l` from the level above it. For a quick refresher on interpreting the permission bits and updating them with `chmod`, see [this guide](https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/).
+Generally, when we put folders in `$GROUP_HOME` or `$GROUP_SCRATCH`, it is so that we can collaborate on an analysis within the research group, so multiple people need to be able to access the folders. If you create a new folder in `$GROUP_HOME` or `$GROUP_SCRATCH`, please check the folder’s permissions to ensure that other group members are able to access its contents. For example, you can inspect a folder’s permissions by running `ls -l` from the level above it. For a quick refresher on interpreting the permission bits and updating them with `chmod`, see [a guide to changing file permissions in the terminal](https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/).
 
 ## 18.9 Running big jobs
 
