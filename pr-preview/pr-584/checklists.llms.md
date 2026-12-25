@@ -1,5 +1,7 @@
 # 20  Checklists
 
+PREVIEW_BANNER_PLACEHOLDER
+
 ## 20.1 Onboarding checklist
 
 Welcome to the lab! New members should complete the following checklist during their first week:

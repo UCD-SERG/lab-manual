@@ -1,5 +1,7 @@
 # 25  Manuscript Preparation and Publication
 
+PREVIEW_BANNER_PLACEHOLDER
+
 ## 25.1 Publication Process
 
 The typical workflow for manuscript preparation and publication:

@@ -1,5 +1,7 @@
 # Copilot Setup Steps File
 
+PREVIEW_BANNER_PLACEHOLDER
+
 This appendix contains the complete `.github/workflows/copilot-setup-steps.yml` file used to configure the GitHub Copilot coding agent’s environment.
 
 > **NOTE:**

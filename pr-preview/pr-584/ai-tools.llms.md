@@ -1,5 +1,7 @@
 # 19  Working with AI
 
+PREVIEW_BANNER_PLACEHOLDER
+
 Our notes on working responsibly and effectively with AI coding assistants have moved to a dedicated site: **[Working with AI](https://morrison-lab.github.io/wai/)** (source: <https://github.com/Morrison-Lab/wai>).
 
 That site covers:

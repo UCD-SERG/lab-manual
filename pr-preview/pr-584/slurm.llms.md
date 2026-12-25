@@ -1,5 +1,7 @@
 # 18  High-performance computing (HPC)
 
+PREVIEW_BANNER_PLACEHOLDER
+
 When you need to run a script that requires a large amount of RAM, large files, or that uses parallelization, UC Davis provides several high-performance computing (HPC) resources.
 
 ## 18.1 UC Davis Computing Resources

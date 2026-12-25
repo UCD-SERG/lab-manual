@@ -1,5 +1,7 @@
 # 24  Writing
 
+PREVIEW_BANNER_PLACEHOLDER
+
 ## 24.1 Writing to Clarify Your Thinking
 
 Writing is a powerful tool for clarifying your thoughts, even before you start searching for answers. When questions or ideas come up, it’s good practice to write them down immediately—this helps you:

@@ -1,5 +1,7 @@
 # 5  Code repositories
 
+PREVIEW_BANNER_PLACEHOLDER
+
 This chapter has moved to [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/), the Morrison Lab’s general-purpose guide to coding for research projects: **[Code repositories](https://morrison-lab.github.io/psc/chapters/code-repositories.html)** (source: <https://github.com/Morrison-Lab/psc>).
 
 That page covers:

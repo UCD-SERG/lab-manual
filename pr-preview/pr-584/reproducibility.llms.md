@@ -1,5 +1,7 @@
 # 4  Reproducibility
 
+PREVIEW_BANNER_PLACEHOLDER
+
 Our lab adopts the following practices to maximize the reproducibility of our work.
 
 1.  Design studies with appropriate methodology and adherence to best practices in epidemiology and biostatistics

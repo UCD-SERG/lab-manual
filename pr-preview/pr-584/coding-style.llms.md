@@ -1,5 +1,7 @@
 # 7  R Code Style
 
+PREVIEW_BANNER_PLACEHOLDER
+
 This chapter has moved to [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/), the Morrison Lab’s general-purpose guide to coding for research projects: **[R Code Style](https://morrison-lab.github.io/psc/chapters/coding-style.html)** (source: <https://github.com/Morrison-Lab/psc>).
 
 That page covers:

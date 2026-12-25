@@ -1,5 +1,7 @@
 # 23  Teaching and Mentoring
 
+PREVIEW_BANNER_PLACEHOLDER
+
 Every lab member teaches and mentors, whatever their career stage. This chapter describes what we expect, and how to teach, mentor, and give instructions well. For advice on being mentored, see [Section 22.3.1](professional-development.llms.md#sec-managing-up).
 
 ## 23.1 See One, Do One, Teach One

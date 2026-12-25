@@ -1,5 +1,7 @@
 # 2  Culture and conduct
 
+PREVIEW_BANNER_PLACEHOLDER
+
 ## 2.1 Lab culture
 
 We are committed to a lab culture that is collaborative, supportive, inclusive, open, and free from discrimination and harassment.

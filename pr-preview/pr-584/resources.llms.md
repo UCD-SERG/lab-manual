@@ -1,5 +1,7 @@
 # 21  Resources
 
+PREVIEW_BANNER_PLACEHOLDER
+
 General-purpose resources have moved to the Morrison Lab’s sister sites:
 
 - R, Git and GitHub, the command line, Python, Julia, and open science: the [Resources page](https://morrison-lab.github.io/psc/chapters/resources.html) of [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/)
