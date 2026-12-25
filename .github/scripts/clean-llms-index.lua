@@ -16,7 +16,10 @@ if input == nil then
 end
 
 local function plain_title(markdown)
-  local title = pandoc.utils.stringify(pandoc.read(markdown, "markdown"))
+  -- Put a word first so that a title such as "1. Setup" is not read as a list.
+  -- Turn off smart punctuation so that quotes stay as they are.
+  local document = pandoc.read("title " .. markdown, "markdown-smart")
+  local title = pandoc.utils.stringify(document):gsub("^title%s*", "")
   -- Turn non-breaking spaces (UTF-8 C2 A0) into spaces, then collapse runs.
   title = title:gsub("\194\160", " "):gsub("%s+", " ")
   return title

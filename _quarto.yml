@@ -16,6 +16,10 @@ project:
   type: book
   output-dir: docs
   post-render: .github/scripts/clean-llms-index.lua
+  resources:
+    # Without this file, GitHub Pages runs Jekyll on the site,
+    # which would convert the .llms.md files instead of serving them
+    - .nojekyll
 
 book:
   title: "UCD-SeRG Lab Manual"
