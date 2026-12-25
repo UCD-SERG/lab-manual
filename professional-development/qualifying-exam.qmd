@@ -16,25 +16,30 @@ If you are in another graduate program, ask your program coordinator for its gui
 
 @tbl-qe-timeline is a starting point, not a set of deadlines.
 Agree on your own dates with your PI and your QE chair.
-The steps marked "GGE" come from the June 2023 GGE guide linked above.
+The GGE steps come from the June 2023 GGE guide linked above,
+which requires some of them and only suggests others.
 The 30-day application deadline is from Graduate Studies, as of December 2026.
 
 | Time before the exam | What to do |
 |:----------|:------------------------------|
-| 6 months | Start the QE application (GGE). Start studying regularly. |
-| 3 to 6 months | Meet each committee member for the first time. Ask what they expect you to know. |
-| 2 to 3 months | Share a proposal draft with your PI, and revise it. |
-| 1 month | Send the committee an outline of the proposal (GGE). Check that your application is in: Graduate Studies wants it at least 30 days before the exam. |
-| 3 to 4 weeks | Do your first practice exam. |
-| 2 to 3 weeks | Meet each committee member again. GGE asks for at least two meetings with each member. |
-| 1 to 2 weeks | Send the committee the written proposal, at least one week before the exam (GGE). Do another practice exam, and revise your slides. |
+| 6 months | Start the QE application (suggested by GGE). Start studying regularly. |
+| 3 to 6 months | Submit your committee nominations. GGE says to schedule the exam at least 3 months after they reach Graduate Studies. Meet each committee member for the first time, and ask what they expect you to know. |
+| 2 to 3 months | Share a proposal draft with your PI, and revise it. Do an informal practice run, such as presenting the proposal to other students. |
+| 1 month | Send the committee an outline of the proposal (suggested by GGE). Check that Graduate Studies has your application, which is due at least 30 days before the exam. |
+| 3 to 4 weeks | Do a full practice exam. |
+| 2 to 3 weeks | Meet each committee member again. GGE requires at least two meetings with each member. |
+| 1 to 2 weeks | Send the committee the written proposal, which GGE requires at least one week before the exam. Do another practice exam, and revise your slides. |
 | 1 week | Confirm the time and room with everyone. Try the projector in that room. |
 | The day before | Stop adding technical content by about 6 pm. Rest. |
 
 : Example timeline for preparing for the qualifying exam {#tbl-qe-timeline}
 
-GGE also requires a public research seminar before the exam,
-so schedule that when you schedule the exam.
+Two other GGE steps also need a place in your timeline:
+
+- GGE requires a research seminar on your proposed dissertation research before the exam.
+- If your committee sets a written component,
+  you should have at least 2 months to complete it,
+  and it is due back at least 2 weeks before the exam.
 
 ### Practice runs
 
