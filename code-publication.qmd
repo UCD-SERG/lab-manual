@@ -1,4 +1,4 @@
-# Code Publication
+# Code Publication {#sec-code-publication}
 
 This chapter has moved to
 [*Principles of Scientific Computing*](https://morrison-lab.github.io/psc/),

@@ -1,0 +1,14 @@
+# Open a pull request when a newer version of a GitHub Action is available.
+# Minor updates share one pull request; each major update gets its own.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      actions:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    commit-message:
+      prefix: "chore(actions)"

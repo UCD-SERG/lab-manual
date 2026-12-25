@@ -14,7 +14,7 @@ jobs:
       contents: read
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up R
         uses: r-lib/actions/setup-r@v2
@@ -27,6 +27,9 @@ jobs:
         # `Remotes: rstudio/bookdown` entry via the GitHub API, which
         # intermittently rate-limits and fails this job (the DOI check
         # needs none of the book's dependencies).
+        # Run outside the repository: its .Rprofile activates renv, whose
+        # install.packages() reads that same `Remotes` entry (#568).
+        working-directory: ${{ runner.temp }}
         run: install.packages(c("bib2df", "httr", "jsonlite", "stringr"))
         shell: Rscript {0}
 
@@ -46,6 +49,8 @@ jobs:
           Rscript .github/scripts/check-bibliography-dois.R $BIB_FILES
         env:
           BIB_FILES: ${{ steps.find-bibs.outputs.bib_files }}
+          # Use the library installed above, not renv's project library.
+          RENV_CONFIG_AUTOLOADER_ENABLED: "FALSE"
 
       - name: Summary
         if: success()

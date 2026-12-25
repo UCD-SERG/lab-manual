@@ -57,7 +57,7 @@ Using reporting checklists ensures that publications contain information needed 
 - CONSORT for randomized trials
 - STROBE for observational studies
 - PRISMA for systematic reviews
-- Others as appropriate (see [EQUATOR Network](https://www.equator-network.org/))
+- Others as appropriate (see [EQUATOR Network](https://equator-network.org/))
 
 ## Manuscript Checklist
 
