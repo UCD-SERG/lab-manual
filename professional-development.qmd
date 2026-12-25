@@ -69,6 +69,10 @@ in [*Principles of Scientific Writing*](https://morrison-lab.github.io/psw/).
 - [NIH Funding Opportunities](https://grants.nih.gov)
 - [NIH Grant Writing Resources](https://grants.nih.gov/grants-process/write-application)
 
+## Preparing for the PhD Qualifying Exam {#sec-qualifying-exam}
+
+{{< include professional-development/qualifying-exam.qmd >}}
+
 ## PhD Dissertation Requirements {#sec-dissertation-requirements}
 
 {{< include professional-development/dissertation-requirements.qmd >}}

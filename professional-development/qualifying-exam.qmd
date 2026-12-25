@@ -1,0 +1,65 @@
+The qualifying exam (QE) is the exam that a PhD student passes to advance to candidacy.
+This section is about how to prepare.
+For the rules, use the official pages,
+because requirements and deadlines change:
+
+- [Graduate Studies: Doctoral Qualifying Exam](https://grad.ucdavis.edu/doctoral-qualifying-exam),
+  for the application deadline, committee membership, and possible results
+- [Graduate Group in Epidemiology (GGE): PhD Degree Requirements](https://www.epi.ucdavis.edu/node/846),
+  for what to finish before the exam
+- [GGE Qualifying Exam: Tips for Success](https://gge.vetmed.ucdavis.edu/sites/g/files/dgvnsk5081/files/inline-files/GGE%20QE%20Guidelines_June2023.pdf)
+  (June 2023), for the format of the exam and the steps leading up to it
+
+If you are in another graduate program, ask your program coordinator for its guidelines.
+
+### Example timeline {#sec-qe-timeline}
+
+@tbl-qe-timeline is a starting point, not a set of deadlines.
+Agree on your own dates with your PI and your QE chair.
+The steps marked "GGE" come from the June 2023 GGE guide linked above.
+The 30-day application deadline is from Graduate Studies, as of December 2026.
+
+| Time before the exam | What to do |
+|:----------|:------------------------------|
+| 6 months | Start the QE application (GGE). Start studying regularly. |
+| 3 to 6 months | Meet each committee member for the first time. Ask what they expect you to know. |
+| 2 to 3 months | Share a proposal draft with your PI, and revise it. |
+| 1 month | Send the committee an outline of the proposal (GGE). Check that your application is in: Graduate Studies wants it at least 30 days before the exam. |
+| 3 to 4 weeks | Do your first practice exam. |
+| 2 to 3 weeks | Meet each committee member again. GGE asks for at least two meetings with each member. |
+| 1 to 2 weeks | Send the committee the written proposal, at least one week before the exam (GGE). Do another practice exam, and revise your slides. |
+| 1 week | Confirm the time and room with everyone. Try the projector in that room. |
+| The day before | Stop adding technical content by about 6 pm. Rest. |
+
+: Example timeline for preparing for the qualifying exam {#tbl-qe-timeline}
+
+GGE also requires a public research seminar before the exam,
+so schedule that when you schedule the exam.
+
+### Practice runs
+
+Build practice exams into your timeline from the start,
+and leave time after each one to act on what you learn.
+Ask people who have already passed their QE to play the examiners.
+Have them interrupt you with questions, as a committee would,
+and practice answering at a whiteboard.
+
+Practice what to do when you do not know an answer:
+say so, and then explain how you would find out.
+
+### Meetings with committee members
+
+Use these meetings to learn what each member cares about.
+Useful questions include:
+
+- Which topics do you expect me to know well?
+- What kinds of questions do you usually ask?
+- Which parts of my proposal are unclear, or need a stronger justification?
+
+As one example of what an examiner looks for,
+see Dr. Morrison's [oral qualifying exam expectations](https://demorrison.ucdavis.edu/gge-qe.html).
+
+### The day before
+
+Stop trying to add technical content after about 6 pm on the day before the exam.
+It is more important to be as rested and relaxed as you can manage.
