@@ -66,7 +66,7 @@ Reproducible workflows allow a user to reproduce study estimates and ideally fig
 - Chapter 10: Github
 - Chapter 11: Unix
 
-For additional learning resources on reproducible research practices, see the [UC Davis DataLab workshop on reproducible research](https://github.com/ucdavisdatalab/workshop_research_computing).
+For additional learning resources on reproducible research practices, see the [UC Davis DataLab Research Computing Starter Pack](https://github.com/ucdavisdatalab/workshop_research_computing).
 
 ## Process and analyze data with internal replication and masking
 
