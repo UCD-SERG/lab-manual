@@ -89,18 +89,22 @@ to create summary/regression tables,
 convert to [`{flextable}`](https://davidgohel.github.io/flextable/)
 for styling,
 and export to Excel with
-[`{flexlsx}`](https://cran.r-project.org/package=flexlsx).
+[`{flexlsx}`](https://cran.r-project.org/package=flexlsx),
+which adds the table to a workbook made with
+[`{openxlsx2}`](https://cran.r-project.org/package=openxlsx2).
 
 ```{{r}}
 #| eval: false
 
 tbl1 <-
-  trial |>
+  gtsummary::trial |>
   gtsummary::tbl_summary(by = trt) |>
   gtsummary::as_flex_table() |>
   flextable::autofit()
 
-flexlsx::write_xlsx(tbl1, path = here::here("results", "table-1.xlsx"))
+workbook <- openxlsx2::wb_workbook()$add_worksheet("Table 1")
+workbook <- flexlsx::wb_add_flextable(workbook, sheet = "Table 1", ft = tbl1)
+workbook$save(here::here("results", "table-1.xlsx"))
 ```
 
 This gives you a reproducible table pipeline:

@@ -35,11 +35,12 @@ ssh USERNAME@shiva.ucdavis.edu
 
 You will be prompted to enter your UC Davis credentials and may need to complete two-factor authentication. 
 
-Once you log in, you can view the contents of your home directory in command line by entering `cd $HOME`. You can create subfolders within this directory using the `mkdir` command. For example, you could make a "code" subdirectory and clone a Github repository there using the following code: 
+Once you log in, you can view the contents of your home directory in command line by entering `ls $HOME`. You can create subfolders within this directory using the `mkdir` command. For example, you could make a "code" subdirectory and clone a Github repository there using the following code: 
 
 ```bash
 cd $HOME
 mkdir code
+cd code
 git clone https://github.com/jadebc/covid19-infections.git
 ```
 
@@ -57,7 +58,7 @@ R_LIBS=~/R/x86_64-pc-linux-gnu-library/4.0.2
 
 Alternatively, run an R script with the following code on the cluster:
 
-```bash
+```r
 r_environ_file_path = file.path(Sys.getenv("HOME"), ".Renviron")
 if (!file.exists(r_environ_file_path)) file.create(r_environ_file_path)
 
@@ -67,7 +68,8 @@ cat("\nR_LIBS=~/R/x86_64-pc-linux-gnu-library/4.0.2",
 
 To load packages that run off of C++, you'll need to set the correct compiler options in your R environment. 
 
-Open the Makevars file (`vi ~/.R/Makevars`) and append the following lines
+Create the `~/.R` directory if you do not have one (`mkdir -p ~/.R`),
+then open the Makevars file (`vi ~/.R/Makevars`) and append the following lines:
 
 ```bash
 CXX14FLAGS=-O3 -march=native -mtune=native -fPIC
@@ -76,7 +78,7 @@ CXX14=g++
 
 Alternatively, create an R script with the following code, and run it on the cluster: 
 
-```bash
+```r
 dotR = file.path(Sys.getenv("HOME"), ".R")
 if (!file.exists(dotR)) dir.create(dotR)
 
@@ -119,7 +121,7 @@ sdev
 You should only have to install packages once. The cluster may require that you specify the repository where the package is downloaded from. You may also need to add an additional argument to install.packages to prevent the packages from locking after installation:
 
 ```r
-install.packages(<PACKAGE NAME>, repos="https://cran.r-project.org", 
+install.packages("PACKAGE_NAME", repos="https://cran.r-project.org", 
                   INSTALL_opts = "--no-lock")
 ```
 
@@ -149,7 +151,7 @@ Rscript install-packages.R # Alternatively, run a package installation script in
 Figuring out the issues with some packages will require some trial and error. If you are still encountering problems installing a package, you may have to install other dependencies manually by reading through the error messages. If you try to install a dependency from CRAN and it isn't working, it may be a module. You can search for it using the `module spider` command: 
 
 ```bash
-module spider DEPENDENCY NAME
+module spider DEPENDENCY_NAME
 ```
 
 You can also reach out to UC Davis HPC support for help. Visit [hpc.ucdavis.edu](https://hpc.ucdavis.edu/) for support information.
@@ -167,7 +169,7 @@ Typically, you will want to initially test your scripts by initiating a developm
 sdev
 
 # Load all the modules required by the packages you are using
-module load MODULE NAME  
+module load MODULE_NAME
 
 # Load R (default version)*
 module load R 
@@ -187,7 +189,7 @@ When using RStudio Server, you can test your code interactively. However, do NOT
 ### Filepaths & configuration on the cluster
 In most cases, you will want to test that the file paths work correctly on the cluster. You will likely need to add code to the configuration file in the project repository that specifies cluster-specific file paths. Here is an example: 
 
-```bash
+```r
 # set cluster-specific file paths
 if(Sys.getenv("LMOD_SYSHOST")!=""){
   
@@ -353,7 +355,6 @@ The file `analysis.out` will contain the log file for the R script `analysis.R`.
 #SBATCH --mail-type=ALL
 #SBATCH --cpus-per-task=16
 #SBATCH --mem=64G
-#SBATCH --mem=64G
 #SBATCH --output=00-run_inc_log.out
 #SBATCH --time=47:59:00
 
@@ -383,5 +384,5 @@ sbatch myjob.sh
 To check on the status of your job, enter the following code into terminal: 
 
 ```bash
-squeue -u $USERNAME
+squeue -u $USER
 ```
