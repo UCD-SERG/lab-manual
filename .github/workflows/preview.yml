@@ -10,6 +10,12 @@ on:
       - labeled
       - unlabeled
 
+# Each label added to a PR starts another run. Keep only the newest one, so that
+# runs for the same PR do not push to gh-pages at the same time and fail.
+concurrency:
+  group: preview-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
 jobs:
   build-deploy:
     runs-on: ubuntu-latest
