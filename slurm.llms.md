@@ -17,6 +17,19 @@ When you need to run a script that requires a large amount of RAM, large files, 
 
 For detailed information about PHS shared compute environments, including access procedures, security guidelines, and usage policies, please refer to the [PHS Shared Compute Environments Guide](assets/files/PHS_Shared_Compute_Environments.pdf).
 
+#### 18.1.1.1 Rules for Shiva and Mercury
+
+The [PHS guide](assets/files/PHS_Shared_Compute_Environments.pdf) sets these rules for both servers:
+
+- **Accounts:** each server has its own accounts, so request access to each one you need. The guide gives the address to email.
+- **Backups:** neither server is backed up. Keep another copy of anything that you cannot recreate, such as code in a Git repository.
+- **Identifiable data:** keep it encrypted with [VeraCrypt](https://veracrypt.io/), and open the encrypted volume only while you are working with the data.
+- **Moving files:** use SFTP, which programs such as [FileZilla](https://filezilla-project.org/) support.
+
+On Shiva, submit all work through Slurm. Do not run jobs on the head node, which is the computer that you log in to.
+
+#### 18.1.1.2 Getting help
+
 Contact lab leadership for assistance with:
 
 - Requesting access to computing resources
@@ -31,7 +44,7 @@ To access a UC Davis HPC cluster, in terminal, log in using SSH. For example, to
 ssh USERNAME@shiva.ucdavis.edu
 ```
 
-You will be prompted to enter your UC Davis credentials and may need to complete two-factor authentication.
+You will be prompted to enter your password and may need to complete two-factor authentication. Shiva and Mercury have their own accounts (see [Section 18.1.1.1](#sec-shiva-mercury-rules)).
 
 Once you log in, you can view the contents of your home directory in command line by entering `ls $HOME`. You can create subfolders within this directory using the `mkdir` command. For example, you could make a “code” subdirectory and clone a Github repository there using the following code:
 
@@ -375,7 +388,7 @@ cd /scratch/users/USERNAME # Full path
 
 You can also navigate to these using the File Explorer if available through a web interface.
 
-`$HOME` typically has a volume quota (e.g., 15 GB). `$SCRATCH` typically has a larger volume quota (e.g., 100 TB), but files here may get deleted after a certain period of inactivity. Thus, use `$SCRATCH` for test files, exploratory analyses, and temporary storage. Use `$HOME` for long-term storage of important files and more finalized analyses.
+`$HOME` typically has a volume quota (e.g., 15 GB). `$SCRATCH` typically has a larger volume quota (e.g., 100 TB), but files here may get deleted after a certain period of inactivity. Thus, use `$SCRATCH` for test files, exploratory analyses, and temporary storage. Use `$HOME` for long-term storage of important files and more finalized analyses. Shiva and Mercury have no backups, so keep another copy of those files somewhere else.
 
 Check with the [UC Davis HPC documentation](https://hpc.ucdavis.edu/) for specific storage options and quotas.
 
