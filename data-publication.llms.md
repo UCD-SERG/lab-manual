@@ -65,6 +65,20 @@ For more examples of what constitutes PHI, please refer to this link: https://cp
 
 For learning about working with geospatial data, see the [UC Davis DataLab GIS workshops](https://github.com/ucdavisdatalab), including resources on QGIS and spatial SQL.
 
+### 17.2.4 How this advice differs from HIPAA Safe Harbor
+
+The advice above is less strict than [the HIPAA Safe Harbor method](https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html), which lists 18 kinds of identifiers to remove. [Table 17.1](#tbl-safe-harbor-differences) shows the three main differences, so do not describe a dataset as meeting Safe Harbor only because it follows this chapter.
+
+| Topic | This chapter | Safe Harbor |
+|:---|:---|:---|
+| Dates | Year and week of the year can stay | Remove every part of a date about a person except the year |
+| Places | Names of districts, sub-districts, and places with 20,000 people or more can stay | Remove every place smaller than a state. The 20,000-person rule covers only the first three digits of a ZIP code |
+| Ages | Age in months can stay | Group all ages over 89 as “90 or older” |
+
+Table 17.1: How this chapter’s advice differs from HIPAA Safe Harbor
+
+HIPAA also allows a second method, Expert Determination, in which a qualified expert finds and documents that the risk of identifying anyone is very small. Some studies are not covered by HIPAA at all. Ask lab leadership which standard your study must meet before you publish its data.
+
 ## 17.3 Create public IDs
 
 ### 17.3.1 Rationale

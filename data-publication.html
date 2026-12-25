@@ -69,9 +69,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7e59af76ff77570cd5be87fb1ae45fa8.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-9ab1e802fcc5a5a6562897c68c24e72e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-3fb7a42b696391d87266e2a21b646e0c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-f96d2219453da0876632d9fd1d208777.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -533,6 +533,7 @@ div.csl-indent {
   <li><a href="#personal-information" id="toc-personal-information" class="nav-link" data-scroll-target="#personal-information"><span class="header-section-number">17.2.1</span> Personal information</a></li>
   <li><a href="#dates" id="toc-dates" class="nav-link" data-scroll-target="#dates"><span class="header-section-number">17.2.2</span> Dates</a></li>
   <li><a href="#geographic-information" id="toc-geographic-information" class="nav-link" data-scroll-target="#geographic-information"><span class="header-section-number">17.2.3</span> Geographic information</a></li>
+  <li><a href="#sec-safe-harbor-differences" id="toc-sec-safe-harbor-differences" class="nav-link" data-scroll-target="#sec-safe-harbor-differences"><span class="header-section-number">17.2.4</span> How this advice differs from HIPAA Safe Harbor</a></li>
   </ul></li>
   <li><a href="#create-public-ids" id="toc-create-public-ids" class="nav-link" data-scroll-target="#create-public-ids"><span class="header-section-number">17.3</span> Create public IDs</a>
   <ul class="collapse">
@@ -635,6 +636,51 @@ analysis_data_public_codebook.txt</code></pre>
 <p>If an analysis requires GPS locations (e.g., to make a map), then typically we include a disclaimer in the article’s data availability statement that explains we cannot make GPS locations public to protect participant confidentiality. As a middle ground, we typically make our <em>code</em> public that runs on the geo-located data for transparency, even if independent researchers can’t actually run that code (although please be careful to ensure the code itself does not in any way include geographic identifiers).</p>
 <p>For more examples of what constitutes PHI, please refer to this link: https://cphs.berkeley.edu/hipaa/hipaa18.html</p>
 <p>For learning about working with geospatial data, see the <a href="https://github.com/ucdavisdatalab">UC Davis DataLab GIS workshops</a>, including resources on QGIS and spatial SQL.</p>
+</section>
+<section id="sec-safe-harbor-differences" class="level3" data-number="17.2.4">
+<h3 data-number="17.2.4" class="anchored" data-anchor-id="sec-safe-harbor-differences"><span class="header-section-number">17.2.4</span> How this advice differs from HIPAA Safe Harbor</h3>
+<p>The advice above is less strict than <a href="https://www.hhs.gov/hipaa/for-professionals/special-topics/de-identification/index.html">the HIPAA Safe Harbor method</a>, which lists 18 kinds of identifiers to remove. <a href="#tbl-safe-harbor-differences" class="quarto-xref">Table&nbsp;<span>17.1</span></a> shows the three main differences, so do not describe a dataset as meeting Safe Harbor only because it follows this chapter.</p>
+<div id="tbl-safe-harbor-differences" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-safe-harbor-differences-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;17.1: How this chapter’s advice differs from HIPAA Safe Harbor
+</figcaption>
+<div aria-describedby="tbl-safe-harbor-differences-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 41%">
+<col style="width: 38%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Topic</th>
+<th style="text-align: left;">This chapter</th>
+<th style="text-align: left;">Safe Harbor</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Dates</td>
+<td style="text-align: left;">Year and week of the year can stay</td>
+<td style="text-align: left;">Remove every part of a date about a person except the year</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Places</td>
+<td style="text-align: left;">Names of districts, sub-districts, and places with 20,000 people or more can stay</td>
+<td style="text-align: left;">Remove every place smaller than a state. The 20,000-person rule covers only the first three digits of a ZIP code</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Ages</td>
+<td style="text-align: left;">Age in months can stay</td>
+<td style="text-align: left;">Group all ages over 89 as “90 or older”</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>HIPAA also allows a second method, Expert Determination, in which a qualified expert finds and documents that the risk of identifying anyone is very small. Some studies are not covered by HIPAA at all. Ask lab leadership which standard your study must meet before you publish its data.</p>
 </section>
 </section>
 <section id="create-public-ids" class="level2" data-number="17.3">
