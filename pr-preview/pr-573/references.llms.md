@@ -1,3 +1,0 @@
-# References
-
-PREVIEW_BANNER_PLACEHOLDER
