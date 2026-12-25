@@ -19,10 +19,10 @@ jobs:
       image: rocker/verse:latest
     steps:
       - name: Checkout repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Disable renv
         run: echo "RENV_CONFIG_AUTOLOADER_ENABLED=FALSE" >> $GITHUB_ENV
 
       - name: Run Spelling Check test
-        uses: insightsengineering/r-spellcheck-action@v3.0.2
+        uses: insightsengineering/r-spellcheck-action@v3.0.3
