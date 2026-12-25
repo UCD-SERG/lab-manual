@@ -109,7 +109,7 @@ you may be eligible for a free Copilot seat.
 
 :::{#fig-request-copilot-seat}
 
-![ ](assets/images/github-copilot-invitation-email.png)
+![](assets/images/github-copilot-invitation-email.png){fig-alt="Invitation to join the UC Davis organization on GitHub. The box labeled 'Ask for a GitHub Copilot seat (optional)' is checked, above the 'Join UC Davis' and 'Decline' buttons."}
 
 UC Davis GitHub invitation with Copilot seat option
 :::
@@ -125,7 +125,7 @@ UC Davis GitHub invitation with Copilot seat option
 
 :::{#fig-copilot-settings-org-options}
 
-![](assets/images/github-copilot-settings-page.png)
+![](assets/images/github-copilot-settings-page.png){fig-alt="The ucdavis entry in the GitHub Copilot settings, with the note 'Admins have enabled Copilot for this organization, but you don't have access' and a 'Remove request' button, which appears after you request a seat."}
 
 GitHub Copilot settings page showing organization options
 
