@@ -51,6 +51,21 @@ General-purpose resources have moved to the Morrison Lab's sister sites:
 - Who is a global health expert? [@ojiako2023]
 - [Transforming Global Health Partnerships](https://link.springer.com/book/9783031537929)
 
+## Infectious disease epidemiology and modeling
+
+- [Infectious Disease Epidemiology: a Model-based Approach (IDEMA)](https://andreashandel.github.io/IDEMAcourse/) ---
+  Free materials for an online course that Andreas Handel developed at the University of Georgia,
+  covering topics such as reproductive numbers,
+  transmission routes,
+  and infectious disease control.
+  Its exercises use the [`{DSAIDE}`](https://ahgroup.github.io/DSAIDE/) R package,
+  and it has a [companion book](https://andreashandel.github.io/IDEMAbook/)
+  (still in progress as of December 2026).
+- [Andreas Handel's other courses](https://www.andreashandel.com/projects.html#category=Course) ---
+  Free materials on applied data analysis,
+  simulation modeling in immunology,
+  and tools for modeling and data science.
+
 ## Comparable Lab Manuals
 
 Exploring lab manuals from peer research groups helps us identify best practices,
@@ -86,6 +101,25 @@ and align our open science standards with the broader computational biology and 
   A Quarto-based manual for Easton White's research group at UNH,
   featuring role-specific administrative checklists
   and curated reading lists organized by career stage.
+
+## Example Lab Websites
+
+These sites are useful references for designing a lab website:
+
+- [Lab Website Template](https://greenelab.github.io/lab-website-template/)
+  ([GitHub repository](https://github.com/greenelab/lab-website-template)) ---
+  The Greene Lab's website template,
+  with components for research, team, and blog pages,
+  and automatic citations for publications.
+- [Evo-Epi Laboratory](https://ksw9.github.io/)
+  ([GitHub repository](https://github.com/ksw9/ksw9.github.io)) ---
+  Katharine Walter's lab website at the University of Utah,
+  built from the Lab Website Template.
+- [DEEP Policy Lab](https://deeppolicylab.github.io/) ---
+  A Quarto website for an energy and climate policy research group,
+  with pages for projects, publications, and policy impact.
+- [Shiba Research Group](https://koichiroshiba.com/) ---
+  The website of a social epidemiology lab at the Boston University School of Public Health.
 
 ## Reading and Watching List {#sec-reading-watching-list}
 
