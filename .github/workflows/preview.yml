@@ -18,7 +18,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0  # Fetch full history for git diff
 
@@ -41,7 +41,7 @@ jobs:
       # preview builds. After a successful run the populated tree is cached, so
       # subsequent runs don't hit the network for TeX packages.
       - name: Cache TinyTeX
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.TinyTeX
           key: tinytex-${{ runner.os }}-v1
@@ -97,7 +97,7 @@ jobs:
           PREVIEW_CHANGED_CHAPTERS: ${{ env.PREVIEW_CHANGED_CHAPTERS }}
 
       - name: Deploy PR Preview
-        uses: rossjrw/pr-preview-action@main
+        uses: rossjrw/pr-preview-action@v1.8.2
         with:
           source-dir: ./docs/
           # Deploy on label changes too, not just open/reopen/synchronize

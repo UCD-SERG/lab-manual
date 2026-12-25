@@ -39,7 +39,7 @@ you can usually respond with:
 > [quote the content that was already there before]"
 
 The reviewer doesn't need to know that they missed it the last time
-(see also: [implicature](https://en.wikipedia.org/wiki/Implicature).
+(see also: [implicature](https://en.wikipedia.org/wiki/Implicature)).
 
 **Additional tips:**
 

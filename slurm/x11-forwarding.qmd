@@ -6,7 +6,7 @@ or a web browser that sees the network from Shiva's position rather than from yo
 X11 forwarding sends every window update across the network,
 so it suits a text editor much better than it suits a browser.
 When all you want is to view a web page that Shiva itself is serving,
-such as an [RStudio Server](https://posit.co/products/open-source/rstudio-server/) session
+such as an [RStudio Server](https://posit.co/products/open-source/rstudio-server) session
 or a rendered report,
 forward the port instead and use the browser already on your own computer:
 

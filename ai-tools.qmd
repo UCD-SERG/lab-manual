@@ -41,3 +41,7 @@ lives on the linked wai pages above --- follow the matching bullet to find it.
 ## Institutional AI account access {#sec-institutional-ai-access}
 
 {{< include ai-tools/institutional-accounts.qmd >}}
+
+## Reading this manual with an AI agent {#sec-ai-reading-this-manual}
+
+{{< include ai-tools/reading-this-manual-with-an-ai-agent.qmd >}}

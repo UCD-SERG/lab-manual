@@ -7,6 +7,7 @@ When you need to run a script that requires a large amount of RAM, large files, 
 ### Available Resources
 
 **UC Davis HPC Clusters:**
+
 - **Farm Cluster** ([hpc.ucdavis.edu](https://hpc.ucdavis.edu/)): UC Davis's primary HPC cluster providing shared computing resources for research
 
 **PHS Shared Compute Environments:**
@@ -18,6 +19,7 @@ For lab members affiliated with the School of Public Health Sciences (PHS), addi
 For detailed information about PHS shared compute environments, including access procedures, security guidelines, and usage policies, please refer to the [PHS Shared Compute Environments Guide](assets/files/PHS_Shared_Compute_Environments.pdf).
 
 Contact lab leadership for assistance with:
+
 - Requesting access to computing resources
 - Choosing the appropriate computing environment for your project
 - Setting up your computing environment
@@ -326,7 +328,7 @@ For example, you can inspect a folder's permissions
 by running `ls -l` from the level above it.
 For a quick refresher on interpreting the permission bits
 and updating them with `chmod`,
-see [this guide](https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/).
+see [a guide to changing file permissions in the terminal](https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/).
 
 
 ## Running big jobs
