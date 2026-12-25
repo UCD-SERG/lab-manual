@@ -41,7 +41,7 @@ jobs:
       # preview builds. After a successful run the populated tree is cached, so
       # subsequent runs don't hit the network for TeX packages.
       - name: Cache TinyTeX
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: ~/.TinyTeX
           key: tinytex-${{ runner.os }}-v1
