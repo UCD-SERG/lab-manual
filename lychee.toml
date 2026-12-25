@@ -64,5 +64,9 @@ exclude = [
   "https://github.com/.*/pulls\\?q=.*review-requested.*",
   # Example preview URLs in documentation (not real URLs)
   "https://preview.*",
-  "https://preview/.*"
+  "https://preview/.*",
+  # TEMPORARY: Quarto writes this page list when the site is published,
+  # so the pull request that adds it cannot find it yet.
+  # Remove this line once the list is online (https://github.com/UCD-SERG/lab-manual/issues/574).
+  "https://ucd-serg.github.io/lab-manual/llms.txt"
 ]

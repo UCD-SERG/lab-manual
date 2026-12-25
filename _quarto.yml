@@ -15,6 +15,11 @@
 project:
   type: book
   output-dir: docs
+  post-render: .github/scripts/clean-llms-index.lua
+  resources:
+    # Without this file, GitHub Pages runs Jekyll on the site,
+    # which would convert the .llms.md files instead of serving them
+    - .nojekyll
 
 book:
   title: "UCD-SeRG Lab Manual"
@@ -33,6 +38,7 @@ book:
   repo-url: https://github.com/UCD-SERG/lab-manual
   repo-actions: [edit, source, issue]
   downloads: [pdf, epub, docx]
+  llms-txt: true
   chapters:
     - index.qmd
     - culture-and-conduct.qmd

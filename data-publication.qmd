@@ -128,7 +128,7 @@ For additional guidance on data documentation best practices,
 see the [UC Davis DataLab workshop on data documentation](https://github.com/ucdavisdatalab/workshop_how-to-data-documentation).  
 
 ### Steps for creating an Open Science Framework (OSF) repository:
-1. Create a new OSF project per these instructions: https://help.osf.io/article/252-create-a-project 
+1. Create a new OSF project per these instructions: https://help.osf.io/article/353-welcome-to-projects 
 2. Create a data component and upload the datasets in .csv and .rds format along with the codebooks.  The primary format for public dissemination is .csv but we make the .rds files available too as auxiliary files for convenience.
 3. Create a notebook component and upload the final .html files (which will not be on github... but see optional item below)
 4. On the OSF landing Wiki,  provide some context.  Here is a recent example: https://osf.io/954bt/

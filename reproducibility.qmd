@@ -66,7 +66,7 @@ Reproducible workflows allow a user to reproduce study estimates and ideally fig
 - Chapter 10: Github
 - Chapter 11: Unix
 
-For additional learning resources on reproducible research practices, see the [UC Davis DataLab workshop on reproducible research](https://github.com/ucdavisdatalab/workshop_reproducible_research).
+For additional learning resources on reproducible research practices, see the [UC Davis DataLab Research Computing Starter Pack](https://github.com/ucdavisdatalab/workshop_research_computing).
 
 ## Process and analyze data with internal replication and masking
 
@@ -79,16 +79,16 @@ that peer-reviewed articles contain the information needed
 for readers to assess the validity of your work
 and/or attempt to reproduce it.
 A collection of reporting checklists is available
-from the [EQUATOR Network](https://www.equator-network.org/) [@equatornetwork].
+from the [EQUATOR Network](https://equator-network.org/) [@equatornetwork].
 Commonly used checklists in our lab include:
 
-- [CONSORT](https://www.equator-network.org/reporting-guidelines/consort/)
+- [CONSORT](https://equator-network.org/reporting-guidelines/consort/)
   (Consolidated Standards of Reporting Trials)
   for randomized trials
-- [STROBE](https://www.equator-network.org/reporting-guidelines/strobe/)
+- [STROBE](https://equator-network.org/reporting-guidelines/strobe/)
   (Strengthening the Reporting of Observational Studies in Epidemiology)
   for observational studies
-- [STARD](https://www.equator-network.org/reporting-guidelines/stard/)
+- [STARD](https://equator-network.org/reporting-guidelines/stard/)
   (Standards for Reporting Diagnostic Accuracy Studies)
   for diagnostic accuracy studies
 

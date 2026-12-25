@@ -49,7 +49,8 @@ copilot-instructions.md wins. Read it before non-trivial content edits.
   in October 2026; edit it there
 - `inst/WORDLIST` - accepted spell-check terms
 - `lychee.toml` - link-checker config; `.lintr.R` - lint config
-- `.github/workflows/` - CI; `.github/scripts/` - R, Python, and shell helpers for preview/checks
+- `.github/workflows/` - CI; `.github/scripts/` - R, Python, and shell helpers for preview/checks,
+  and `clean-llms-index.lua`, which tidies `llms.txt` after each render
 - `docs/`, `.quarto/`, `_freeze/`, `*_files/` - build outputs, git-ignored; do not edit
 
 ## Build, preview, render

@@ -14,7 +14,7 @@ Diversity takes many forms, and includes, but is not limited to, differences in 
 
 ## Protecting human subjects {#sec-protecting-human-subjects}
 
-All lab members must complete [CITI Human Subjects Biomedical Group 1](https://research.ucdavis.edu/policiescompliance/irb-admin/education/) training and share their certificate with the lab leadership. Team members will be added to relevant Institutional Review Board protocols prior to their start date to ensure they have permission to work with identifiable datasets. 
+All lab members must complete the [CITI Basic course for Biomedical Researchers](https://irb.ucdavis.edu/about-irb/outreach/citi-2/) and share their certificate with the lab leadership. Team members will be added to relevant Institutional Review Board protocols prior to their start date to ensure they have permission to work with identifiable datasets. 
 
 One of the most relevant aspects of protecting human subjects in our work is maintaining confidentiality. For students supporting our data science efforts, in practice this means: 
 
