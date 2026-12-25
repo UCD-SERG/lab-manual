@@ -91,11 +91,61 @@ Our guidelines for slide decks, our presentation and poster resources, and our c
 - [NIH Funding Opportunities](https://grants.nih.gov)
 - [NIH Grant Writing Resources](https://grants.nih.gov/grants-process/write-application)
 
-## 22.6 PhD Dissertation Requirements
+## 22.6 Preparing for the PhD Qualifying Exam
+
+The qualifying exam (QE) is the exam that a PhD student passes to advance to candidacy. This section is about how to prepare. For the rules, use the official pages, because requirements and deadlines change:
+
+- [Graduate Studies: Doctoral Qualifying Exam](https://grad.ucdavis.edu/doctoral-qualifying-exam), for committee membership and possible results
+- [Graduate Group in Epidemiology (GGE): PhD Degree Requirements](https://www.epi.ucdavis.edu/node/846), for what to finish before the exam
+- [Guide to Qualifying Examinations in the GGE](https://gge.vetmed.ucdavis.edu/sites/g/files/dgvnsk5081/files/inline-files/GGE%20Qualifying%20Exam%20Guidelines%2020260330.pdf) (version 1.0, March 30, 2026), for the steps, deadlines, and format of the exam. Check the [GGE policies page](https://gge.vetmed.ucdavis.edu/policies) for a newer version.
+
+If you are in another graduate program, ask your program coordinator for its guidelines.
+
+### 22.6.1 Example Timeline
+
+[Table 22.1](#tbl-qe-timeline) combines the deadlines in the March 2026 GGE guide with suggestions from this manual. The suggestions are a starting point, so agree on your own dates with your PI and your QE chair.
+
+| Time before the exam | GGE deadlines | Our suggestions |
+|:---|:---|:---|
+| The January before the academic year of your exam | Talk with your PI, then submit the GGE QE Request Form. GGE sends out committee assignments by March. |  |
+| 3 to 6 months | Contact each committee member to arrange a meeting about expectations. Poll them, and your PI, for the dates of your proposal seminar and exam. Do the contacting and polling no later than 90 days before the exam. | Start studying regularly. Send a short outline of your proposal before each meeting. |
+| 2 to 3 months | Submit the QE application through GradSphere, ideally 60 days ahead and at least 40. (Graduate Studies itself asks for 30.) | Share a proposal draft with your PI, and revise it. Do an informal practice run, such as presenting the proposal to other students. |
+| 3 to 4 weeks |  | Do a full practice exam. |
+| 2 to 3 weeks | Email the final proposal to every committee member at least 14 days ahead. | Meet with any committee member who has open questions about your proposal. |
+| 1 to 2 weeks | Give your proposal seminar at least 7 days ahead. | Do another practice exam, and revise your slides. |
+| 1 week |  | Remind everyone of the date, time, and room. Try the projector in that room. |
+| The day before |  | Send one more reminder, then rest (see [Section 22.6.4](#sec-qe-day-before)). |
+
+Table 22.1: Example timeline for preparing for the qualifying exam
+
+The proposal seminar has its own deadlines:
+
+- Ask the GGE Coordinator for a room at least 45 days before the seminar.
+- Email the coordinator the final title, abstract, room, and Zoom link at least 14 days before the seminar.
+
+### 22.6.2 Practice Runs
+
+Build practice exams into your timeline from the start, and leave time after each one to act on what you learn. Ask people who have already passed their QE to play the examiners. Have them interrupt you with questions, as a committee would, and practice answering at a whiteboard.
+
+Practice what to do when you do not know an answer: say so, and then explain how you would find out.
+
+### 22.6.3 Meetings with Committee Members
+
+Use these meetings to learn what each member cares about. Useful questions include:
+
+- Which topics do you expect me to know well?
+- What kinds of questions do you usually ask?
+- Which parts of my proposal are unclear, or need a stronger justification?
+
+### 22.6.4 The Day Before
+
+Stop trying to add technical content after about 6 pm on the day before the exam. It is more important to be as rested and relaxed as you can manage.
+
+## 22.7 PhD Dissertation Requirements
 
 Understanding what constitutes a sufficient PhD dissertation is crucial for setting realistic expectations and timelines. The dissertation represents an important milestone, but it doesn’t need to be your magnum opus.
 
-### 22.6.1 Review Previous Dissertations
+### 22.7.1 Review Previous Dissertations
 
 Before setting your dissertation goals, read previous dissertations from students in your program. This helps you:
 
@@ -106,7 +156,7 @@ Before setting your dissertation goals, read previous dissertations from student
 
 Most universities maintain electronic dissertation repositories, making it easy to access recent examples from your program.
 
-### 22.6.2 Publication Requirements
+### 22.7.2 Publication Requirements
 
 Three first-author papers typically suffice for a dissertation in public health and biomedical sciences. If academic peers in reputable journals have approved your work through peer review, this demonstrates that your research meets professional standards. Your dissertation committee should recognize this external validation.
 
@@ -117,13 +167,13 @@ The specific publication requirements may vary by program and institution, so co
 - Contribution to the scientific literature
 - Readiness for an academic or research career
 
-### 22.6.3 External Validation and Fast-Tracking
+### 22.7.3 External Validation and Fast-Tracking
 
 If you have a job offer waiting, you can usually get fast-tracked through the dissertation process. The reasoning is straightforward: your work has been externally validated as worthwhile by prospective employers.
 
 Since most post-PhD positions offer better compensation than graduate stipends, it’s difficult to justify prolonging your graduation when you’ve already demonstrated professional competence. This applies whether the job offer is in academia, industry, government, or nonprofit sectors.
 
-### 22.6.4 Historical Context: The Masterpiece Tradition
+### 22.7.4 Historical Context: The Masterpiece Tradition
 
 The [dissertation](https://en.wikipedia.org/wiki/Thesis) (or thesis), a requirement for earning a [PhD](https://en.wikipedia.org/wiki/Doctor_of_Philosophy#History), is a spiritual successor to an apprentice’s [masterpiece](https://en.wikipedia.org/wiki/Masterpiece#History) in craft guilds. Historically, a masterpiece was the piece of work that demonstrated an apprentice had achieved sufficient skill to join the guild as a master craftsperson. It was not meant to be the best work they would ever produce—it was meant to prove they were ready to work independently.
 
@@ -135,7 +185,7 @@ Similarly, your dissertation should demonstrate that you’re ready to conduct i
 - It doesn’t need to be all-encompassing
 - It just needs to constitute incremental progress in your field
 
-### 22.6.5 Setting Realistic Expectations
+### 22.7.5 Setting Realistic Expectations
 
 Many PhD students struggle with perfectionism or “scope creep” in their dissertations. Remember:
 
@@ -146,13 +196,13 @@ Many PhD students struggle with perfectionism or “scope creep” in their diss
 
 Focus on making a solid, incremental contribution to knowledge in your field. That’s what a dissertation is meant to be—no more, no less.
 
-### 22.6.6 Resources
+### 22.7.6 Resources
 
 **Dissertation writing tools:**
 
 - [quarto-thesis](https://github.com/nmfs-opensci/quarto-thesis) - Quarto extension for creating masters or PhD theses with professional LaTeX formatting
 
-## 22.7 Teaching and Outreach
+## 22.8 Teaching and Outreach
 
 Teaching and outreach are valuable professional development opportunities:
 
@@ -164,7 +214,7 @@ See [Section 23.3](teaching-and-mentoring.llms.md#sec-practicing-teaching) for t
 
 The [UC Davis DataLab](https://github.com/ucdavisdatalab) offers various workshops and learning materials that can support your teaching and professional development. Their [workshop index](https://ucdavisdatalab.github.io/workshop_index/) provides a comprehensive catalog of available resources.
 
-## 22.8 Networking
+## 22.9 Networking
 
 Building a professional network is important for your career:
 
