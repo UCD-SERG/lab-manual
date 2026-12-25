@@ -23,14 +23,14 @@ The 30-day application deadline is from Graduate Studies, as of December 2026.
 | Time before the exam | What to do |
 |:----------|:------------------------------|
 | 6 months | Start the QE application, as the GGE guide advises. Start studying regularly. |
-| 3 to 6 months | Submit your committee nominations. GGE says to schedule the exam at least 3 months after they reach Graduate Studies. Meet each committee member for the first time, and ask what they expect you to know. |
+| 3 to 6 months | Submit your committee nominations. GGE says to schedule the exam at least 3 months after they reach Graduate Studies. Meet each committee member for the first time. Send a short outline of your proposal beforehand, and ask what they expect you to know. |
 | 2 to 3 months | Share a proposal draft with your PI, and revise it. Do an informal practice run, such as presenting the proposal to other students. |
-| 1 month | Send the committee an outline of the proposal (suggested by GGE). Check that Graduate Studies has your application, which is due at least 30 days before the exam. |
+| 1 month | Send the committee an updated outline of the proposal. GGE suggests that they have one by now. Check that Graduate Studies has your application, which is due at least 30 days before the exam. |
 | 3 to 4 weeks | Do a full practice exam. |
 | 2 to 3 weeks | Meet each committee member again. GGE requires at least two meetings with each member. |
 | 1 to 2 weeks | Send the committee the written proposal, which GGE requires at least one week before the exam. Do another practice exam, and revise your slides. |
-| 1 week | Confirm the time and room with everyone. Try the projector in that room. |
-| The day before | Rest (see @sec-qe-day-before). |
+| 1 week | Remind everyone of the date, time, and room. Try the projector in that room. |
+| The day before | Send one more reminder, then rest (see @sec-qe-day-before). |
 
 : Example timeline for preparing for the qualifying exam {#tbl-qe-timeline}
 
