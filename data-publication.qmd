@@ -66,6 +66,10 @@ For more examples of what constitutes PHI, please refer to this link: https://cp
 
 For learning about working with geospatial data, see the [UC Davis DataLab GIS workshops](https://github.com/ucdavisdatalab), including resources on QGIS and spatial SQL. 
 
+### How this advice differs from HIPAA Safe Harbor {#sec-safe-harbor-differences}
+
+{{< include data-publication/safe-harbor-differences.qmd >}}
+
 ## Create public IDs
 
 ### Rationale
