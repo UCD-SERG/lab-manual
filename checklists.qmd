@@ -6,7 +6,7 @@ Welcome to the lab! New members should complete the following checklist during t
 
 - [ ] **Account setup**: Request and confirm access to GitHub (join the `UCD-SERG` organization),
   Microsoft Teams, UC Davis email, and lab Box and SharePoint folders.
-- [ ] **Required trainings**: Complete required CITI Human Subjects Biomedical Group 1 training
+- [ ] **Required trainings**: Complete the [CITI Basic course for Biomedical Researchers](https://irb.ucdavis.edu/about-irb/outreach/citi-2/)
   and share your certificate with lab leadership (see @sec-protecting-human-subjects).
 - [ ] **Read the lab manual**: Review lab culture and conduct (@sec-culture-and-conduct),
   then the [coding style](https://morrison-lab.github.io/psc/chapters/coding-style.html)
