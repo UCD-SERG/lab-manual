@@ -49,7 +49,7 @@ Any specific dates (e.g., study visit dates, birth dates, treatment dates) are u
 
 ------------------------------------------------------------------------
 
-> ***Caution!** If making changes to the format of dates or ages, make sure your analysis code runs on these modified versions of the data (step 3)!*
+> ***Caution!** If making changes to the format of dates or ages, make sure your analysis code runs on these modified versions of the data (step 4)!*
 
 ------------------------------------------------------------------------
 
@@ -81,7 +81,7 @@ Create a public ID that can be used to uniquely identify participants and that c
 
 ------------------------------------------------------------------------
 
-> ***Caution!** Note that small differences may arise if the new public IDs do not necessarily order participants in the same way as the internal IDs. The small differences are all in estimates that rely on resampling, such as Bootstrap CIs, permutation P-values, and TMLE, as the resampling process may lead tp slightly different re-samples. The key here, to ensure the results are consistent irrespective of the dataset used, is simply to not assign public IDs randomly. Use `rank()` on the internal ID instead of `row_number()` to ensure that the order is always the same.*
+> ***Caution!** Note that small differences may arise if the new public IDs do not necessarily order participants in the same way as the internal IDs. The small differences are all in estimates that rely on resampling, such as Bootstrap CIs, permutation P-values, and TMLE, as the resampling process may lead to slightly different re-samples. The key here, to ensure the results are consistent irrespective of the dataset used, is simply to not assign public IDs randomly. Use `rank()` on the internal ID instead of `row_number()` to ensure that the order is always the same.*
 
 ------------------------------------------------------------------------
 
@@ -93,7 +93,7 @@ Please see the reproducible example provided by the [Proctor Lab at UCSF](https:
 2.  `code/DEMO_generate_public_IDs.R`- creates randomly generated public IDs that can be matched to the trial’s assigned patient IDs.\
 3.  `data/make_public/DEMO_internal_to_publicID.csv`- the output from step \#2, a bridge dataset with two variables- the new public ID and the patient’s assigned ID.\
 4.  `code/DEMO_create_public_datasets.R`- joins the public IDs to the trial’s full dataset, and strips it of the assigned patient ID.
-5.  `data/public/`- folder containing the output from step \#3- de-identified public dataset, in csv and rds formats, with uniquely identifying public IDs that cannot be easily linked back to the patient’s ID.
+5.  `data/public/`- folder containing the output from step \#4- de-identified public dataset, in csv and rds formats, with uniquely identifying public IDs that cannot be easily linked back to the patient’s ID.
 
 The example workflow is accessible via GitHub: https://github.com/proctor-ucsf/dcc-handbook/tree/master/templates/making-data-public
 

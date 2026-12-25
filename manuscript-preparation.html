@@ -700,18 +700,20 @@ div.csl-indent {
 </section>
 <section id="formatting-tables-with-gtsummary-flextable-flexlsx" class="level2" data-number="25.7">
 <h2 data-number="25.7" class="anchored" data-anchor-id="formatting-tables-with-gtsummary-flextable-flexlsx"><span class="header-section-number">25.7</span> Formatting tables with <code>gtsummary</code> + <code>flextable</code> + <code>flexlsx</code></h2>
-<p>One practical workflow for publication-ready tables is to use <a href="https://www.danieldsjoberg.com/gtsummary/"><code>{gtsummary}</code></a> to create summary/regression tables, convert to <a href="https://davidgohel.github.io/flextable/"><code>{flextable}</code></a> for styling, and export to Excel with <a href="https://cran.r-project.org/package=flexlsx"><code>{flexlsx}</code></a>.</p>
+<p>One practical workflow for publication-ready tables is to use <a href="https://www.danieldsjoberg.com/gtsummary/"><code>{gtsummary}</code></a> to create summary/regression tables, convert to <a href="https://davidgohel.github.io/flextable/"><code>{flextable}</code></a> for styling, and export to Excel with <a href="https://cran.r-project.org/package=flexlsx"><code>{flexlsx}</code></a>, which adds the table to a workbook made with <a href="https://cran.r-project.org/package=openxlsx2"><code>{openxlsx2}</code></a>.</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co">#| eval: false</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>tbl1 <span class="ot">&lt;-</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  trial <span class="sc">|&gt;</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  gtsummary<span class="sc">::</span>trial <span class="sc">|&gt;</span></span>
 <span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  gtsummary<span class="sc">::</span><span class="fu">tbl_summary</span>(<span class="at">by =</span> trt) <span class="sc">|&gt;</span></span>
 <span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  gtsummary<span class="sc">::</span><span class="fu">as_flex_table</span>() <span class="sc">|&gt;</span></span>
 <span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  flextable<span class="sc">::</span><span class="fu">autofit</span>()</span>
 <span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>flexlsx<span class="sc">::</span><span class="fu">write_xlsx</span>(tbl1, <span class="at">path =</span> here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"results"</span>, <span class="st">"table-1.xlsx"</span>))</span>
-<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>workbook <span class="ot">&lt;-</span> openxlsx2<span class="sc">::</span><span class="fu">wb_workbook</span>()<span class="sc">$</span><span class="fu">add_worksheet</span>(<span class="st">"Table 1"</span>)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>workbook <span class="ot">&lt;-</span> flexlsx<span class="sc">::</span><span class="fu">wb_add_flextable</span>(workbook, <span class="at">sheet =</span> <span class="st">"Table 1"</span>, <span class="at">ft =</span> tbl1)</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>workbook<span class="sc">$</span><span class="fu">save</span>(here<span class="sc">::</span><span class="fu">here</span>(<span class="st">"results"</span>, <span class="st">"table-1.xlsx"</span>))</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>This gives you a reproducible table pipeline:</p>
 <ul>
 <li>Define table content with <code>gtsummary::tbl_summary()</code> (or <code>gtsummary::tbl_regression()</code> for model tables).</li>
