@@ -63,7 +63,7 @@ Reproducible workflows allow a user to reproduce study estimates and ideally fig
 - [Coding style](#sec-r-code-style)
 - [Code publication](#sec-code-publication)
 - [Working with big data](#sec-big-data)
-- [Github](#sec-github)
+- [GitHub](#sec-github)
 - [Unix](#sec-unix)
 
 For additional learning resources on reproducible research practices, see the [UC Davis DataLab workshop on reproducible research](https://github.com/ucdavisdatalab/workshop_reproducible_research).
@@ -101,7 +101,7 @@ A preprint is a scientific manuscript that has not been peer reviewed. Preprint 
 
 ## Publish data (when possible) and replication scripts
 
-Publishing data and replication scripts allows other scientists to reproduce your work and to build upon it. We typically publish data on the Open Science Framework [@osf], share links to [Github](https://github.com) repositories, and archive code on [Zenodo](https://zenodo.org).
+Publishing data and replication scripts allows other scientists to reproduce your work and to build upon it. We typically publish data on the Open Science Framework [@osf], share links to [GitHub](https://github.com) repositories, and archive code on [Zenodo](https://zenodo.org).
 
 
 
