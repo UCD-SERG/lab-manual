@@ -15,6 +15,7 @@
 project:
   type: book
   output-dir: docs
+  post-render: .github/scripts/clean-llms-index.lua
 
 book:
   title: "UCD-SeRG Lab Manual"
@@ -33,6 +34,7 @@ book:
   repo-url: https://github.com/UCD-SERG/lab-manual
   repo-actions: [edit, source, issue]
   downloads: [pdf, epub, docx]
+  llms-txt: true
   chapters:
     - index.qmd
     - culture-and-conduct.qmd
