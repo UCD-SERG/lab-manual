@@ -1,0 +1,15 @@
+The [PHS guide](assets/files/PHS_Shared_Compute_Environments.pdf) sets these rules for both servers:
+
+- **Accounts:** each server has its own accounts,
+  so request access to each one you need.
+  The guide gives the address to email.
+- **Backups:** neither server is backed up.
+  Keep another copy of anything that you cannot recreate,
+  such as code in a Git repository.
+- **Identifiable data:** keep it encrypted with [VeraCrypt](https://veracrypt.io/),
+  and open the encrypted volume only while you are working with the data.
+- **Moving files:** use SFTP,
+  which programs such as [FileZilla](https://filezilla-project.org/) support.
+
+On Shiva, submit all work through Slurm.
+Do not run jobs on the head node, which is the computer that you log in to.

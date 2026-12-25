@@ -18,6 +18,12 @@ For lab members affiliated with the School of Public Health Sciences (PHS), addi
 
 For detailed information about PHS shared compute environments, including access procedures, security guidelines, and usage policies, please refer to the [PHS Shared Compute Environments Guide](assets/files/PHS_Shared_Compute_Environments.pdf).
 
+#### Rules for Shiva and Mercury {#sec-shiva-mercury-rules}
+
+{{< include slurm/shiva-and-mercury.qmd >}}
+
+#### Getting help
+
 Contact lab leadership for assistance with:
 
 - Requesting access to computing resources
@@ -33,7 +39,8 @@ To access a UC Davis HPC cluster, in terminal, log in using SSH. For example, to
 ssh USERNAME@shiva.ucdavis.edu
 ```
 
-You will be prompted to enter your UC Davis credentials and may need to complete two-factor authentication. 
+You will be prompted to enter your password and may need to complete two-factor authentication.
+Shiva and Mercury have their own accounts (see @sec-shiva-mercury-rules).
 
 Once you log in, you can view the contents of your home directory in command line by entering `ls $HOME`. You can create subfolders within this directory using the `mkdir` command. For example, you could make a "code" subdirectory and clone a Github repository there using the following code: 
 
@@ -303,6 +310,7 @@ cd /scratch/users/USERNAME # Full path
 You can also navigate to these using the File Explorer if available through a web interface.
 
 `$HOME` typically has a volume quota (e.g., 15 GB). `$SCRATCH` typically has a larger volume quota (e.g., 100 TB), but files here may get deleted after a certain period of inactivity. Thus, use `$SCRATCH` for test files, exploratory analyses, and temporary storage. Use `$HOME` for long-term storage of important files and more finalized analyses.
+Shiva and Mercury have no backups, so keep another copy of those files somewhere else.
 
 Check with the [UC Davis HPC documentation](https://hpc.ucdavis.edu/) for specific storage options and quotas.
 
