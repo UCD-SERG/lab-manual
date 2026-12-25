@@ -78,7 +78,7 @@ which include free access to GitHub Pro features and various developer tools.
 
 **To sign up for GitHub Education:**
 
-1. Visit the [GitHub Education website](https://education.github.com/)
+1. Visit the [GitHub Education website](https://github.com/education)
 2. Click "Get benefits" or "Join GitHub Education"
 3. Sign in with your GitHub account (or create one if you don't have one)
 4. Complete the application form using your UC Davis email address (ending in `ucdavis.edu`)
@@ -87,7 +87,7 @@ which include free access to GitHub Pro features and various developer tools.
 
 Once approved,
 you'll have access to the [GitHub Student Developer Pack](https://education.github.com/pack) (for students)
-or [GitHub Teacher Toolbox](https://education.github.com/teachers) (for faculty),
+or [GitHub Teacher Toolbox](https://github.com/education/teachers) (for faculty),
 which includes numerous free tools and services for learning and development.
 
 ### GitHub Copilot Access for UC Davis Members
