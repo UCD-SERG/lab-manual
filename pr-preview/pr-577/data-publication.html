@@ -609,28 +609,41 @@ analysis_data_public_codebook.txt</code></pre>
 <p>In general, datasets are usually too big to save on GitHub, but occasionally they are small. Here is an example of where we actually pushed the data directly to GitHub: https://github.com/ben-arnold/enterics-seroepi/tree/master/data .</p>
 <p>If the data are bigger, then maintaining them under version control in your git repository can be unwieldy. Instead, we recommend using another stable repository that has version control, such as the Open Science Framework <span class="citation" data-cites="osf">(<a href="references.html#ref-osf" role="doc-biblioref"><span>“Open Science Framework,”</span> n.d.</a>)</span>. For example, all of the data from the WASH Benefits trials (led by investigators at Berkeley, icddr,b, IPA-Kenya and others) are all stored through data components nested within in OSF projects: https://osf.io/tprw2/. Another good option is Dryad Digital Repository <span class="citation" data-cites="dryad">(<a href="references.html#ref-dryad" role="doc-biblioref"><span>“Dryad Digital Repository,”</span> n.d.</a>)</span> or institutional digital repositories.</p>
 <p>We recommend cross-linking public files in GitHub (scripts/notebooks only) and OSF/Dryad/institutional digital repositories.</p>
-<p>Below are the main steps to making data public, after finalizing the analysis datasets and scripts:<br>
-1. Remove Protected Health Information (PHI)<br>
-2. Create public IDs or join already created public IDs to the data<br>
-3. Create an OSF repository and/or Dryad/institutional digital repository<br>
-4. Edit analysis scripts to run using the public datasets and test (optional)<br>
-5. Create a public github page for analysis scripts and link to OSF and/or Dryad/Zenodo<br>
-6. Go live</p>
+<p>Below are the main steps to making data public, after finalizing the analysis datasets and scripts:</p>
+<ol type="1">
+<li>Remove Protected Health Information (PHI)<br>
+</li>
+<li>Create public IDs or join already created public IDs to the data<br>
+</li>
+<li>Create an OSF repository and/or Dryad/institutional digital repository<br>
+</li>
+<li>Edit analysis scripts to run using the public datasets and test (optional)<br>
+</li>
+<li>Create a public github page for analysis scripts and link to OSF and/or Dryad/Zenodo<br>
+</li>
+<li>Go live</li>
+</ol>
 </section>
 <section id="removing-phi" class="level2" data-number="17.2">
 <h2 data-number="17.2" class="anchored" data-anchor-id="removing-phi"><span class="header-section-number">17.2</span> Removing PHI</h2>
 <p>Once the data is finalized for analysis, the first step is to strip it of Protected Health Information (PHI), or any other data that could be used to link back to specific participants, such as names, birth dates, or GPS coordinates at the village/neighborhood level or below. PHI includes, but is not limited to:</p>
 <section id="personal-information" class="level3" data-number="17.2.1">
 <h3 data-number="17.2.1" class="anchored" data-anchor-id="personal-information"><span class="header-section-number">17.2.1</span> Personal information</h3>
-<p>These are identifiers that directly point to specific individuals, such as:<br>
-- Names, addresses, photographs, date of birth<br>
-- A combination of age, sex, and geographic location (below population 20,000) is considered identifiable</p>
+<p>These are identifiers that directly point to specific individuals, such as:</p>
+<ul>
+<li>Names, addresses, photographs, date of birth<br>
+</li>
+<li>A combination of age, sex, and geographic location (below population 20,000) is considered identifiable</li>
+</ul>
 </section>
 <section id="dates" class="level3" data-number="17.2.2">
 <h3 data-number="17.2.2" class="anchored" data-anchor-id="dates"><span class="header-section-number">17.2.2</span> Dates</h3>
-<p>Any specific dates (e.g., study visit dates, birth dates, treatment dates) are usually problematic.<br>
-- If a dataset requires high resolution temporal information, coarsen visit or measurement dates to be two variables: year and week of the year (1-52).<br>
-- If a dataset requires age, provide that information without a birth date (typically month resolution is sufficient)</p>
+<p>Any specific dates (e.g., study visit dates, birth dates, treatment dates) are usually problematic.</p>
+<ul>
+<li>If a dataset requires high resolution temporal information, coarsen visit or measurement dates to be two variables: year and week of the year (1-52).<br>
+</li>
+<li>If a dataset requires age, provide that information without a birth date (typically month resolution is sufficient)</li>
+</ul>
 <hr>
 <blockquote class="blockquote">
 <p><em><strong>Caution!</strong> If making changes to the format of dates or ages, make sure your analysis code runs on these modified versions of the data (step 4)! </em></p>
@@ -687,7 +700,7 @@ analysis_data_public_codebook.txt</code></pre>
 <section id="steps-for-creating-an-open-science-framework-osf-repository" class="level3" data-number="17.4.1">
 <h3 data-number="17.4.1" class="anchored" data-anchor-id="steps-for-creating-an-open-science-framework-osf-repository"><span class="header-section-number">17.4.1</span> Steps for creating an Open Science Framework (OSF) repository:</h3>
 <ol type="1">
-<li>Create a new OSF project per these instructions: https://help.osf.io/article/252-create-a-project</li>
+<li>Create a new OSF project per these instructions: https://help.osf.io/article/353-welcome-to-projects</li>
 <li>Create a data component and upload the datasets in .csv and .rds format along with the codebooks. The primary format for public dissemination is .csv but we make the .rds files available too as auxiliary files for convenience.</li>
 <li>Create a notebook component and upload the final .html files (which will not be on github… but see optional item below)</li>
 <li>On the OSF landing Wiki, provide some context. Here is a recent example: https://osf.io/954bt/</li>
@@ -703,9 +716,12 @@ analysis_data_public_codebook.txt</code></pre>
 <section id="create-a-public-github-page-for-public-scripts" class="level2" data-number="17.6">
 <h2 data-number="17.6" class="anchored" data-anchor-id="create-a-public-github-page-for-public-scripts"><span class="header-section-number">17.6</span> Create a public GitHub page for public scripts</h2>
 <p>At minimum, we should include all of the scripts required to run the analyses. <strong>IMPORTANT</strong>: ensure you have taken a snapshot and saved your computing environment using the <code>renv</code> package (see <a href="https://morrison-lab.github.io/psc/chapters/reproducible-environments.html">Reproducible Environments</a>).</p>
-<p>See examples:<br>
-- ACTION - https://github.com/proctor-ucsf/ACTION-public<br>
-- NAITRE - https://github.com/proctor-ucsf/NAITRE-primary</p>
+<p>See examples:</p>
+<ul>
+<li>ACTION - https://github.com/proctor-ucsf/ACTION-public<br>
+</li>
+<li>NAITRE - https://github.com/proctor-ucsf/NAITRE-primary</li>
+</ul>
 <hr>
 <blockquote class="blockquote">
 <p><em><strong>Caution!</strong> Read through the scripts carefully to ensure there is no PHI in the code itself </em></p>

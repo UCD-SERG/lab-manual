@@ -651,14 +651,22 @@ div.csl-indent {
 <h2 data-number="18.1" class="anchored" data-anchor-id="uc-davis-computing-resources"><span class="header-section-number">18.1</span> UC Davis Computing Resources</h2>
 <section id="available-resources" class="level3" data-number="18.1.1">
 <h3 data-number="18.1.1" class="anchored" data-anchor-id="available-resources"><span class="header-section-number">18.1.1</span> Available Resources</h3>
-<p><strong>UC Davis HPC Clusters:</strong> - <strong>Farm Cluster</strong> (<a href="https://hpc.ucdavis.edu/">hpc.ucdavis.edu</a>): UC Davis’s primary HPC cluster providing shared computing resources for research</p>
+<p><strong>UC Davis HPC Clusters:</strong></p>
+<ul>
+<li><strong>Farm Cluster</strong> (<a href="https://hpc.ucdavis.edu/">hpc.ucdavis.edu</a>): UC Davis’s primary HPC cluster providing shared computing resources for research</li>
+</ul>
 <p><strong>PHS Shared Compute Environments:</strong> For lab members affiliated with the School of Public Health Sciences (PHS), additional shared computing environments are available. These environments provide secure, HIPAA-compliant computing resources suitable for working with sensitive health data.</p>
 <ul>
 <li><strong>Shiva</strong> (shiva.ucdavis.edu): SLURM-based cluster for computational work</li>
 <li><strong>Mercury</strong> (mercury.ucdavis.edu): RStudio GUI computing environment</li>
 </ul>
 <p>For detailed information about PHS shared compute environments, including access procedures, security guidelines, and usage policies, please refer to the <a href="assets/files/PHS_Shared_Compute_Environments.pdf">PHS Shared Compute Environments Guide</a>.</p>
-<p>Contact lab leadership for assistance with: - Requesting access to computing resources - Choosing the appropriate computing environment for your project - Setting up your computing environment</p>
+<p>Contact lab leadership for assistance with:</p>
+<ul>
+<li>Requesting access to computing resources</li>
+<li>Choosing the appropriate computing environment for your project</li>
+<li>Setting up your computing environment</li>
+</ul>
 </section>
 </section>
 <section id="getting-started-with-slurm-clusters" class="level2" data-number="18.2">
@@ -789,7 +797,7 @@ div.csl-indent {
 <section id="sec-x11-forwarding" class="level2" data-number="18.6">
 <h2 data-number="18.6" class="anchored" data-anchor-id="sec-x11-forwarding"><span class="header-section-number">18.6</span> Running graphical programs with X11 forwarding</h2>
 <p>Shiva’s SSH server permits X11 forwarding (checked August 2026), so a graphical program started on the cluster can draw its window on your own computer. This is worth setting up when you want a GUI text editor on the cluster, or a web browser that sees the network from Shiva’s position rather than from yours.</p>
-<p>X11 forwarding sends every window update across the network, so it suits a text editor much better than it suits a browser. When all you want is to view a web page that Shiva itself is serving, such as an <a href="https://posit.co/products/open-source/rstudio-server/">RStudio Server</a> session or a rendered report, forward the port instead and use the browser already on your own computer:</p>
+<p>X11 forwarding sends every window update across the network, so it suits a text editor much better than it suits a browser. When all you want is to view a web page that Shiva itself is serving, such as an <a href="https://posit.co/products/open-source/rstudio-server">RStudio Server</a> session or a rendered report, forward the port instead and use the browser already on your own computer:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="co"># from your own computer, not from Shiva</span></span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="fu">ssh</span> <span class="at">-L</span> 8787:localhost:8787 USERNAME@shiva.ucdavis.edu</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>With that running, <code>http://localhost:8787</code> in your local browser reaches the service on Shiva. This is far faster than forwarding a browser window, because only the page data crosses the network rather than every repainted pixel.</p>
@@ -961,7 +969,7 @@ Note
 </section>
 <section id="folder-permissions" class="level3" data-number="18.8.3">
 <h3 data-number="18.8.3" class="anchored" data-anchor-id="folder-permissions"><span class="header-section-number">18.8.3</span> Folder permissions</h3>
-<p>Generally, when we put folders in <code>$GROUP_HOME</code> or <code>$GROUP_SCRATCH</code>, it is so that we can collaborate on an analysis within the research group, so multiple people need to be able to access the folders. If you create a new folder in <code>$GROUP_HOME</code> or <code>$GROUP_SCRATCH</code>, please check the folder’s permissions to ensure that other group members are able to access its contents. For example, you can inspect a folder’s permissions by running <code>ls -l</code> from the level above it. For a quick refresher on interpreting the permission bits and updating them with <code>chmod</code>, see <a href="https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/">this guide</a>.</p>
+<p>Generally, when we put folders in <code>$GROUP_HOME</code> or <code>$GROUP_SCRATCH</code>, it is so that we can collaborate on an analysis within the research group, so multiple people need to be able to access the folders. If you create a new folder in <code>$GROUP_HOME</code> or <code>$GROUP_SCRATCH</code>, please check the folder’s permissions to ensure that other group members are able to access its contents. For example, you can inspect a folder’s permissions by running <code>ls -l</code> from the level above it. For a quick refresher on interpreting the permission bits and updating them with <code>chmod</code>, see <a href="https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/">a guide to changing file permissions in the terminal</a>.</p>
 </section>
 </section>
 <section id="running-big-jobs" class="level2" data-number="18.9">
