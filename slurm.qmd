@@ -324,7 +324,7 @@ For example, you can inspect a folder's permissions
 by running `ls -l` from the level above it.
 For a quick refresher on interpreting the permission bits
 and updating them with `chmod`,
-see [this guide](https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/).
+see [a guide to changing file permissions in the terminal](https://www.chriswrites.com/how-to-change-file-permissions-using-the-terminal/).
 
 
 ## Running big jobs
