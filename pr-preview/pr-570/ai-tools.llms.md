@@ -47,7 +47,7 @@ When using institutional AI accounts:
 
 The website publishes a plain Markdown copy of every page, so that an AI agent can read the manual without the navigation menus and page styling. [Quarto’s output for LLMs](https://quarto.org/docs/websites/website-llms.html) generates these copies each time the site is published:
 
-- `https://ucd-serg.github.io/lab-manual/llms.txt` lists every page, with a link to its Markdown copy.
+- <https://ucd-serg.github.io/lab-manual/llms.txt> lists every page, with a link to its Markdown copy.
 - To find the Markdown copy of one page, replace `.html` in its address with `.llms.md`.
 
 To have an agent follow the manual, give it the address of the list. For example:
