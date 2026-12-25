@@ -54,12 +54,13 @@ General-purpose resources have moved to the Morrison Lab's sister sites:
 ## Infectious disease epidemiology and modeling
 
 - [Infectious Disease Epidemiology: a Model-based Approach (IDEMA)](https://andreashandel.github.io/IDEMAcourse/) ---
-  Free materials for an online course that Andreas Handel teaches at the University of Georgia,
+  Free materials for an online course that Andreas Handel developed at the University of Georgia,
   covering topics such as reproductive numbers,
   transmission routes,
   and infectious disease control.
   Its exercises use the [`{DSAIDE}`](https://ahgroup.github.io/DSAIDE/) R package,
-  and it has a [companion book](https://andreashandel.github.io/IDEMAbook/).
+  and it has a [companion book](https://andreashandel.github.io/IDEMAbook/)
+  (still in progress as of December 2026).
 - [Andreas Handel's other courses](https://www.andreashandel.com/projects.html#category=Course) ---
   Free materials on applied data analysis,
   simulation modeling in immunology,
@@ -110,9 +111,10 @@ These sites are useful references for designing a lab website:
   The Greene Lab's website template,
   with components for research, team, and blog pages,
   and automatic citations for publications.
-- [Evo-Epi Laboratory](https://github.com/ksw9/ksw9.github.io) (GitHub repository) ---
-  The source of Katharine Walter's lab website at the University of Utah,
-  which is built from the Lab Website Template.
+- [Evo-Epi Laboratory](https://ksw9.github.io/)
+  ([GitHub repository](https://github.com/ksw9/ksw9.github.io)) ---
+  Katharine Walter's lab website at the University of Utah,
+  built from the Lab Website Template.
 - [DEEP Policy Lab](https://deeppolicylab.github.io/) ---
   A Quarto website for an energy and climate policy research group,
   with pages for projects, publications, and policy impact.
