@@ -22,7 +22,7 @@ The 30-day application deadline is from Graduate Studies, as of December 2026.
 
 | Time before the exam | What to do |
 |:----------|:------------------------------|
-| 6 months | Start the QE application (suggested by GGE). Start studying regularly. |
+| 6 months | Start the QE application, as the GGE guide advises. Start studying regularly. |
 | 3 to 6 months | Submit your committee nominations. GGE says to schedule the exam at least 3 months after they reach Graduate Studies. Meet each committee member for the first time, and ask what they expect you to know. |
 | 2 to 3 months | Share a proposal draft with your PI, and revise it. Do an informal practice run, such as presenting the proposal to other students. |
 | 1 month | Send the committee an outline of the proposal (suggested by GGE). Check that Graduate Studies has your application, which is due at least 30 days before the exam. |
@@ -30,13 +30,15 @@ The 30-day application deadline is from Graduate Studies, as of December 2026.
 | 2 to 3 weeks | Meet each committee member again. GGE requires at least two meetings with each member. |
 | 1 to 2 weeks | Send the committee the written proposal, which GGE requires at least one week before the exam. Do another practice exam, and revise your slides. |
 | 1 week | Confirm the time and room with everyone. Try the projector in that room. |
-| The day before | Stop adding technical content by about 6 pm. Rest. |
+| The day before | Rest (see @sec-qe-day-before). |
 
 : Example timeline for preparing for the qualifying exam {#tbl-qe-timeline}
 
 Two other GGE steps also need a place in your timeline:
 
 - GGE requires a research seminar on your proposed dissertation research before the exam.
+  All of your committee members attend,
+  and you advertise it by email to the whole GGE at least two weeks ahead.
 - If your committee sets a written component,
   you should have at least 2 months to complete it,
   and it is due back at least 2 weeks before the exam.
@@ -64,7 +66,7 @@ Useful questions include:
 As one example of what an examiner looks for,
 see Dr. Morrison's [oral qualifying exam expectations](https://demorrison.ucdavis.edu/gge-qe.html).
 
-### The day before
+### The day before {#sec-qe-day-before}
 
 Stop trying to add technical content after about 6 pm on the day before the exam.
 It is more important to be as rested and relaxed as you can manage.
